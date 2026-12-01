@@ -1,0 +1,11 @@
+{
+  "text": "How many times larger was Gross margin for Direct than for Retail? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "mode": "x",
+    "a": 6,
+    "b": 0
+  }
+}

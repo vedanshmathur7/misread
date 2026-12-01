@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "easy",
+    "seed": 132009
+  },
+  "task_id": "ope-bar-log_scale-ratio-e-132009",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Peak season: Backorder value (₹)",
+  "x_name": "distribution centre",
+  "x_label": "Distribution Centre",
+  "x": [
+    "Pune DC",
+    "Delhi DC",
+    "Kolkata DC",
+    "Hyderabad DC"
+  ],
+  "x_is_time": false,
+  "metric": "Backorder value",
+  "unit": "₹",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Backorder value",
+      "values": [
+        7780000.0,
+        23300000.0,
+        19700000.0,
+        5120000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Backorder value (₹)"
+}

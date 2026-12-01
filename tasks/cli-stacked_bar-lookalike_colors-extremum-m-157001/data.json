@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "medium",
+    "seed": 157001
+  },
+  "task_id": "cli-stacked_bar-lookalike_colors-extremum-m-157001",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Nursing hours — Week 3 audit",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward A",
+    "Ward C",
+    "ICU",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ],
+  "x_is_time": false,
+  "metric": "Nursing hours",
+  "unit": "hours",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Day shift",
+      "values": [
+        81,
+        111,
+        104,
+        71,
+        60,
+        51
+      ]
+    },
+    {
+      "name": "Night shift",
+      "values": [
+        62,
+        131,
+        155,
+        127,
+        45,
+        21
+      ]
+    },
+    {
+      "name": "Agency",
+      "values": [
+        146,
+        59,
+        61,
+        124,
+        42,
+        135
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Nursing hours (hours)"
+}

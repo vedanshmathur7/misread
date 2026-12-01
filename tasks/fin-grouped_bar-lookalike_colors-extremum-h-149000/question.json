@@ -1,0 +1,18 @@
+{
+  "text": "For which month was West's revenue highest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "which": "highest"
+  },
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 107001
+  },
+  "task_id": "fin-bar-truncated_axis-delta-h-107001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "New accounts by investor update",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25",
+    "Q1 FY26",
+    "Q2 FY26",
+    "Q3 FY26"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "New accounts",
+      "values": [
+        420,
+        429,
+        483,
+        547,
+        592,
+        433,
+        523,
+        568,
+        466,
+        627,
+        632
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

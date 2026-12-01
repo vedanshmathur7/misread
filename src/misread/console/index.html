@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MISREAD — where AI misreads the charts that matter</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><rect x="3" y="14" width="5" height="14" rx="1.5"/><rect x="11" y="8" width="5" height="20" rx="1.5"/><rect x="19" y="18" width="5" height="10" rx="1.5"/><path d="M4 6 L28 26" /></svg>
+    <div>
+      <div class="name">MISREAD</div>
+      <div class="tag">A visual task factory that finds where AI misreads the charts behind real decisions</div>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist">
+    <button role="tab" data-tab="factory" aria-selected="true">Factory</button>
+    <button role="tab" data-tab="findings">Findings</button>
+    <button role="tab" data-tab="explore">Explore tasks</button>
+    <button role="tab" data-tab="human">Beat the AI</button>
+  </nav>
+  <button class="ghost theme" id="themeBtn" title="Toggle light / dark">◐</button>
+</header>
+
+<main>
+  <!-- ============================== FACTORY ============================== -->
+  <section id="tab-factory" class="tab active">
+    <p class="lede">Pick a domain, a chart, a <b>trap</b> and a question. The factory writes the ground-truth data first,
+      draws a <b>clean</b> chart and a <b>trap</b> chart from the <i>same</i> data, and keeps the task only if all
+      8 validation gates pass. If a model is right on the clean chart and wrong on the trap chart, the trap caused it.</p>
+    <div class="controls card">
+      <label>Domain<select id="fSkin"></select></label>
+      <label>Trap<select id="fTrap"></select></label>
+      <label>Chart<select id="fChart"></select></label>
+      <label>Question type<select id="fReason"></select></label>
+      <label>Difficulty<select id="fDiff"></select></label>
+      <button class="primary" id="genBtn">Generate pair</button>
+    </div>
+    <p class="hint" id="trapHint"></p>
+    <div id="genOut" class="gen-out empty">
+      <div class="empty-state">Choose settings and press <b>Generate pair</b>. Takes ~5–15 seconds, because every candidate is checked by OCR and pixel tests.</div>
+    </div>
+  </section>
+
+  <!-- ============================== FINDINGS ============================== -->
+  <section id="tab-findings" class="tab">
+    <div class="tiles" id="tiles"></div>
+    <div class="card" id="findingsCard"><h2>What we found</h2><ul id="findings" class="findings"></ul></div>
+    <div class="grid2">
+      <div class="card"><h2>Accuracy: clean chart vs trap chart</h2>
+        <p class="sub">Each row is a model. The gap between the dots is how much the trap costs it.</p>
+        <div id="dumbbell"></div></div>
+      <div class="card"><h2>Accuracy drop by trap</h2>
+        <p class="sub">Percentage points lost on the trap chart vs the clean chart (same data, same question). Darker = bigger drop.</p>
+        <div id="heatmap"></div></div>
+    </div>
+    <div class="card"><h2>Coverage of the generated set</h2>
+      <p class="sub">How the accepted tasks spread across the factory's dimensions.</p><div id="coverage" class="coverage"></div></div>
+    <div class="card"><h2>Factory health</h2><p class="sub">Every rejected candidate is logged with the gate that rejected it, which shows the guards are doing real work.</p><div id="health"></div></div>
+  </section>
+
+  <!-- ============================== EXPLORE ============================== -->
+  <section id="tab-explore" class="tab">
+    <div class="controls card slim">
+      <label>Trap<select id="xTrap"><option value="">All</option></select></label>
+      <label>Question type<select id="xReason"><option value="">All</option></select></label>
+      <label>Domain<select id="xSkin"><option value="">All</option></select></label>
+      <label class="check"><input type="checkbox" id="xFlips"> Only tasks where a model got the clean chart right and the trap wrong</label>
+      <span class="count" id="xCount"></span>
+    </div>
+    <div id="cards" class="cards"></div>
+  </section>
+
+  <!-- ============================== HUMAN ============================== -->
+  <section id="tab-human" class="tab">
+    <p class="lede">Answer the same questions the models got. Your answers form the <b>human baseline</b> in the findings.</p>
+    <div class="human card">
+      <div class="h-left"><div class="imgwrap" id="hImg"></div></div>
+      <div class="h-right">
+        <div class="score" id="hScore">Score: 0 / 0</div>
+        <div class="q" id="hQ">Loading…</div>
+        <div id="hInput"></div>
+        <div class="row"><button class="primary" id="hSubmit">Submit</button><button class="ghost" id="hNext">Skip / next</button></div>
+        <div id="hResult"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden><div class="modal-box"><button class="ghost close" id="modalClose" aria-label="Close">✕</button><div id="modalBody"></div></div></div>
+<div class="tooltip" id="tip" hidden></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "hard",
+    "seed": 45000
+  },
+  "task_id": "ope-line-lookalike_colors-extremum-h-45000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "On-time delivery — control tower",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Chennai DC",
+      "values": [
+        88.3,
+        84.9,
+        85.1,
+        75.9,
+        76.0,
+        74.0,
+        73.6,
+        73.8,
+        75.5,
+        74.3,
+        81.8
+      ]
+    },
+    {
+      "name": "Kolkata DC",
+      "values": [
+        83.0,
+        76.1,
+        79.5,
+        88.3,
+        89.6,
+        89.5,
+        85.4,
+        90.4,
+        89.5,
+        95.5,
+        93.6
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        92.4,
+        89.9,
+        88.0,
+        83.5,
+        84.9,
+        92.0,
+        99.2,
+        89.9,
+        93.7,
+        86.4,
+        85.9
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

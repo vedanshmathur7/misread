@@ -1,0 +1,9 @@
+{
+  "text": "What was Exports's customer churn for Jul? Give the value in %.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 6
+  }
+}

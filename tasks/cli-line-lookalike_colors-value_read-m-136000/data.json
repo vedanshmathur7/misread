@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 136000
+  },
+  "task_id": "cli-line-lookalike_colors-value_read-m-136000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Post-op review: Heart rate (bpm)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 2177",
+      "values": [
+        106,
+        120,
+        100,
+        128,
+        132,
+        121,
+        137,
+        129
+      ]
+    },
+    {
+      "name": "Patient 3315",
+      "values": [
+        70,
+        77,
+        104,
+        105,
+        80,
+        56,
+        71,
+        45
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "band",
+    "lo": 60,
+    "hi": 100,
+    "label": "Normal range (60–100 bpm)"
+  },
+  "y_label": "Heart rate (bpm)"
+}

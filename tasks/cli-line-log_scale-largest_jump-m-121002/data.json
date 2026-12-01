@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "largest_jump",
+    "difficulty": "medium",
+    "seed": 121002
+  },
+  "task_id": "cli-line-log_scale-largest_jump-m-121002",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: CRP-equivalent marker (ng/L)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5",
+    "Day 6",
+    "Day 7",
+    "Day 8"
+  ],
+  "x_is_time": true,
+  "metric": "CRP-equivalent marker",
+  "unit": "ng/L",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "CRP-equivalent marker",
+      "values": [
+        98.7,
+        140.0,
+        359.0,
+        696.0,
+        876.0,
+        945.0,
+        2700.0,
+        3760.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "CRP-equivalent marker (ng/L)"
+}

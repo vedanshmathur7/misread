@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 153000
+  },
+  "task_id": "ope-grouped_bar-lookalike_colors-value_read-e-153000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Control tower: On-time delivery (%)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        90.7,
+        88.9,
+        89.1,
+        89.1
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        88.8,
+        87.2,
+        89.3,
+        89.9
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

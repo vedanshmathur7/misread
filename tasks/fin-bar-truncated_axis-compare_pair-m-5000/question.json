@@ -1,0 +1,20 @@
+{
+  "text": "Was Gross margin larger for SMB or for Government?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "x": [
+      3,
+      4
+    ]
+  },
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "W3",
+  "unit": "tickets",
+  "signed": false,
+  "options": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ]
+}

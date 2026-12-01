@@ -1,0 +1,22 @@
+{
+  "text": "For which month was Exports's revenue lowest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 2,
+    "which": "lowest"
+  },
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ]
+}

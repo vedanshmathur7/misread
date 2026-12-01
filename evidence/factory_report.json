@@ -1,0 +1,15 @@
+{
+  "requested": 192,
+  "accepted": 192,
+  "attempts": 330,
+  "acceptance_rate": 0.5818,
+  "rejections_by_gate": {
+    "G5_perceptual": 81,
+    "G4_render_matches": 51,
+    "degenerate": 6
+  },
+  "unfilled_slots": [],
+  "seconds": 402.4,
+  "seed0": 1000,
+  "ocr": true
+}

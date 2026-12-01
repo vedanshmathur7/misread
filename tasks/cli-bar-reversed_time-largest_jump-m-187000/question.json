@@ -1,0 +1,18 @@
+{
+  "text": "Compared with the previous hour, on which hour did Respiratory rate increase by the largest absolute amount?",
+  "reasoning": "largest_jump",
+  "kind": "label",
+  "params": {
+    "series": 0
+  },
+  "options": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ]
+}

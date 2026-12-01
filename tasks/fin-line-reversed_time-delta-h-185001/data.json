@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 185001
+  },
+  "task_id": "fin-line-reversed_time-delta-h-185001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Investor update — Revenue (₹ lakh)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Revenue",
+      "values": [
+        550,
+        631,
+        848,
+        924,
+        825,
+        837,
+        705,
+        525,
+        225,
+        347,
+        433
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

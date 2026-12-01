@@ -1,0 +1,53 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "medium",
+    "seed": 181001
+  },
+  "task_id": "cli-line-reversed_time-largest_jump-m-181001",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Heart rate — Week 3 audit",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5",
+    "Day 6",
+    "Day 7",
+    "Day 8"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Heart rate",
+      "values": [
+        71,
+        79,
+        84,
+        60,
+        48,
+        61,
+        58,
+        59
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "band",
+    "lo": 60,
+    "hi": 100,
+    "label": "Normal range (60–100 bpm)"
+  },
+  "y_label": "Heart rate (bpm)"
+}

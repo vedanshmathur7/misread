@@ -1,0 +1,53 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 184000
+  },
+  "task_id": "cli-line-reversed_time-delta-m-184000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Heart rate — Post-op review",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5",
+    "Day 6",
+    "Day 7",
+    "Day 8"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Heart rate",
+      "values": [
+        104,
+        91,
+        82,
+        101,
+        100,
+        49,
+        75,
+        100
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "band",
+    "lo": 60,
+    "hi": 100,
+    "label": "Normal range (60–100 bpm)"
+  },
+  "y_label": "Heart rate (bpm)"
+}

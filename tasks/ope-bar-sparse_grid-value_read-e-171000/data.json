@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 171000
+  },
+  "task_id": "ope-bar-sparse_grid-value_read-e-171000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Fill rate — peak season",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-F02"
+  ],
+  "x_is_time": false,
+  "metric": "Fill rate",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Fill rate",
+      "values": [
+        85.7,
+        88.4,
+        85.8,
+        85.9
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Fill rate (%)"
+}

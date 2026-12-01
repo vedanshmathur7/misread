@@ -1,0 +1,9 @@
+{
+  "text": "On how many quarters was West's customer churn below the target of 6 %?",
+  "reasoning": "threshold_count",
+  "kind": "integer",
+  "params": {
+    "series": 1,
+    "rule": "below_target"
+  }
+}

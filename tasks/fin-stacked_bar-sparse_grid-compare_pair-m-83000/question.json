@@ -1,0 +1,20 @@
+{
+  "text": "Was the Cloud portion of Operating cost larger for Partners or for Direct?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "x": [
+      4,
+      5
+    ]
+  },
+  "options": [
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ]
+}

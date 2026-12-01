@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "hard",
+    "seed": 182003
+  },
+  "task_id": "fin-line-reversed_time-largest_jump-h-182003",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Customer churn by investor update",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "Customer churn",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Customer churn",
+      "values": [
+        5.4,
+        3.8,
+        2.3,
+        1.8,
+        2.8,
+        6.6,
+        4.7,
+        2.9,
+        1.7,
+        2.5,
+        3.1
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Customer churn (%)"
+}

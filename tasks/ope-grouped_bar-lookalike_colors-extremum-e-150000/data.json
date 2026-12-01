@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "easy",
+    "seed": 150000
+  },
+  "task_id": "ope-grouped_bar-lookalike_colors-extremum-e-150000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — peak season",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        15.4,
+        14.5,
+        9.5,
+        7.6
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        18.6,
+        16.1,
+        10.7,
+        9.7
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

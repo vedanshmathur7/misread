@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "medium",
+    "seed": 14000
+  },
+  "task_id": "fin-grouped_bar-truncated_axis-ratio-m-14000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Customer churn (%)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "Customer churn",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "North",
+      "values": [
+        8.1,
+        5.8,
+        5.8,
+        7.2,
+        6.0
+      ]
+    },
+    {
+      "name": "West",
+      "values": [
+        6.7,
+        8.6,
+        6.4,
+        7.0,
+        7.6
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Customer churn (%)"
+}

@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 155000
+  },
+  "task_id": "fin-stacked_bar-lookalike_colors-value_read-h-155000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Quarterly review — Revenue mix (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Revenue mix",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Subscriptions",
+      "values": [
+        102,
+        24,
+        134,
+        62,
+        52,
+        66,
+        240
+      ]
+    },
+    {
+      "name": "Services",
+      "values": [
+        29,
+        29,
+        45,
+        98,
+        206,
+        84,
+        184
+      ]
+    },
+    {
+      "name": "Licences",
+      "values": [
+        33,
+        106,
+        230,
+        248,
+        107,
+        144,
+        72
+      ]
+    },
+    {
+      "name": "Hardware",
+      "values": [
+        260,
+        66,
+        234,
+        257,
+        81,
+        87,
+        234
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue mix (₹ lakh)"
+}

@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "medium",
+    "seed": 53000
+  },
+  "task_id": "fin-grouped_bar-lookalike_colors-extremum-m-53000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Monthly MIS — Operating margin (%)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "East",
+      "values": [
+        26.2,
+        24.2,
+        27.9,
+        26.6,
+        27.0
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        28.5,
+        27.4,
+        29.0,
+        25.8,
+        26.3
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating margin (%)"
+}

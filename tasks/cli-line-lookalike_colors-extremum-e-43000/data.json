@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "easy",
+    "seed": 43000
+  },
+  "task_id": "cli-line-lookalike_colors-extremum-e-43000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Step-down unit: Systolic BP (mmHg)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Systolic BP",
+  "unit": "mmHg",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 3315",
+      "values": [
+        158,
+        159,
+        146,
+        152,
+        161,
+        160
+      ]
+    },
+    {
+      "name": "Patient 7741",
+      "values": [
+        121,
+        116,
+        121,
+        114,
+        116,
+        114
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Systolic BP (mmHg)"
+}

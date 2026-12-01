@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 17000
+  },
+  "task_id": "fin-grouped_bar-truncated_axis-value_read-m-17000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Operating margin by investor update",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "North",
+      "values": [
+        36.5,
+        35.1,
+        33.6,
+        26.7,
+        30.0
+      ]
+    },
+    {
+      "name": "West",
+      "values": [
+        36.9,
+        32.8,
+        25.0,
+        33.4,
+        28.2
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating margin (%)"
+}

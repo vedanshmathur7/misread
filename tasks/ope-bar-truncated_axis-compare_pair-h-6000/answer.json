@@ -1,0 +1,15 @@
+{
+  "kind": "label",
+  "value": "SKU-B07",
+  "unit": "units",
+  "signed": false,
+  "options": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ]
+}

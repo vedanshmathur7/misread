@@ -1,0 +1,7 @@
+{
+  "kind": "number",
+  "value": 60.0,
+  "unit": "mg/dL",
+  "signed": true,
+  "tolerance": 7.12
+}

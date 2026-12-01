@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 29001
+  },
+  "task_id": "fin-line-log_scale-value_read-m-29001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Monthly active users (users)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "Monthly active users",
+  "unit": "users",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Monthly active users",
+      "values": [
+        2960.0,
+        6730.0,
+        24100.0,
+        34000.0,
+        75500.0,
+        150000.0,
+        171000.0,
+        353000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Monthly active users (users)"
+}

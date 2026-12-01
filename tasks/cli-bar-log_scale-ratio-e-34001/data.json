@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "easy",
+    "seed": 34001
+  },
+  "task_id": "cli-bar-log_scale-ratio-e-34001",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Viral load — Bed 12 monitoring",
+  "x_name": "patient",
+  "x_label": "Patient",
+  "x": [
+    "Patient 1042",
+    "Patient 3315",
+    "Patient 5093",
+    "Patient 6188"
+  ],
+  "x_is_time": false,
+  "metric": "Viral load",
+  "unit": "copies/mL",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Viral load",
+      "values": [
+        48400.0,
+        20800.0,
+        22600.0,
+        8960.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Viral load (copies/mL)"
+}

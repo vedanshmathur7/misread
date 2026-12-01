@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 172000
+  },
+  "task_id": "cli-bar-sparse_grid-delta-m-172000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Systolic BP — Week 3 audit",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5",
+    "Day 6",
+    "Day 7",
+    "Day 8"
+  ],
+  "x_is_time": true,
+  "metric": "Systolic BP",
+  "unit": "mmHg",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Systolic BP",
+      "values": [
+        139,
+        147,
+        166,
+        164,
+        172,
+        150,
+        146,
+        128
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Systolic BP (mmHg)"
+}

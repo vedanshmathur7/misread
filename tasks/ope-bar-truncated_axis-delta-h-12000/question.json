@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Avg. dispatch time change from W7 to W10? Give the signed change in hours (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      6,
+      9
+    ]
+  }
+}

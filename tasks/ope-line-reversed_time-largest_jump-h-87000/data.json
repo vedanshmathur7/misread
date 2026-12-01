@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "hard",
+    "seed": 87000
+  },
+  "task_id": "ope-line-reversed_time-largest_jump-h-87000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "On-time delivery — control tower",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "On-time delivery",
+      "values": [
+        87.7,
+        72.9,
+        78.1,
+        73.7,
+        72.5,
+        76.7,
+        88.9,
+        82.8,
+        73.3,
+        77.9,
+        72.2
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

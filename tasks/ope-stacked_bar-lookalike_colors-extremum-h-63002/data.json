@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "hard",
+    "seed": 63002
+  },
+  "task_id": "ope-stacked_bar-lookalike_colors-extremum-h-63002",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Shipments — Q3 ops review",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Shipments",
+  "unit": "orders",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Express",
+      "values": [
+        112,
+        449,
+        48,
+        439,
+        176,
+        438,
+        293
+      ]
+    },
+    {
+      "name": "Standard",
+      "values": [
+        420,
+        109,
+        138,
+        460,
+        194,
+        74,
+        359
+      ]
+    },
+    {
+      "name": "Bulk",
+      "values": [
+        374,
+        25,
+        132,
+        284,
+        317,
+        118,
+        179
+      ]
+    },
+    {
+      "name": "Returns",
+      "values": [
+        426,
+        44,
+        22,
+        100,
+        415,
+        408,
+        419
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Shipments (orders)"
+}

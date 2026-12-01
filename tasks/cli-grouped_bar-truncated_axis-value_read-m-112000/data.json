@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 112000
+  },
+  "task_id": "cli-grouped_bar-truncated_axis-value_read-m-112000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Heart rate — Step-down unit",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 1042",
+      "values": [
+        111,
+        110,
+        125,
+        100,
+        113
+      ]
+    },
+    {
+      "name": "Patient 3315",
+      "values": [
+        136,
+        107,
+        127,
+        99,
+        107
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Heart rate (bpm)"
+}

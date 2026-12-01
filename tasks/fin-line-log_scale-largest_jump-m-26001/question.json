@@ -1,0 +1,18 @@
+{
+  "text": "Compared with the previous quarter, on which quarter did API calls increase by the largest absolute amount?",
+  "reasoning": "largest_jump",
+  "kind": "label",
+  "params": {
+    "series": 0
+  },
+  "options": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "compare_pair",
+    "difficulty": "hard",
+    "seed": 84000
+  },
+  "task_id": "ope-stacked_bar-sparse_grid-compare_pair-h-84000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Q3 ops review: Warehouse hours (hours)",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Warehouse hours",
+  "unit": "hours",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Picking",
+      "values": [
+        167,
+        58,
+        58,
+        32,
+        105,
+        99,
+        130
+      ]
+    },
+    {
+      "name": "Packing",
+      "values": [
+        179,
+        36,
+        32,
+        10,
+        147,
+        114,
+        117
+      ]
+    },
+    {
+      "name": "Loading",
+      "values": [
+        15,
+        44,
+        100,
+        62,
+        102,
+        66,
+        111
+      ]
+    },
+    {
+      "name": "Cycle count",
+      "values": [
+        172,
+        151,
+        92,
+        17,
+        60,
+        37,
+        56
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Warehouse hours (hours)"
+}

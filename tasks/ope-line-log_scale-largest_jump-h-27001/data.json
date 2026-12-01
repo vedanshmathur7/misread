@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "largest_jump",
+    "difficulty": "hard",
+    "seed": 27001
+  },
+  "task_id": "ope-line-log_scale-largest_jump-h-27001",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Weekly S&OP: Backorder value (₹)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "Backorder value",
+  "unit": "₹",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Backorder value",
+      "values": [
+        19400.0,
+        19500.0,
+        27400.0,
+        43400.0,
+        99900.0,
+        244000.0,
+        361000.0,
+        525000.0,
+        582000.0,
+        1740000.0,
+        2260000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Backorder value (₹)"
+}

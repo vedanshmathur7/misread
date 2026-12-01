@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 70000
+  },
+  "task_id": "cli-line-sparse_grid-delta-e-70000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Heart rate — Bed 12 monitoring",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5",
+    "Day 6"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Heart rate",
+      "values": [
+        100,
+        114,
+        115,
+        120,
+        121,
+        121
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Heart rate (bpm)"
+}

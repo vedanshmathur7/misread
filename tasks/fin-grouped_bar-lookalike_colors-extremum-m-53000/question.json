@@ -1,0 +1,16 @@
+{
+  "text": "For which month was East's operating margin highest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "which": "highest"
+  },
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ]
+}

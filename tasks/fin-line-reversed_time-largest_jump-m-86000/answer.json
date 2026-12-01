@@ -1,0 +1,16 @@
+{
+  "kind": "label",
+  "value": "Apr",
+  "unit": "₹ lakh",
+  "signed": false,
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "text": "On how many hours was Patient 1042's Respiratory rate higher than Patient 2177's?",
+  "reasoning": "cross_count",
+  "kind": "integer",
+  "params": {
+    "series": 1,
+    "a": 0,
+    "b": 1
+  }
+}

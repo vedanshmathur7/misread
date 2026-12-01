@@ -1,0 +1,17 @@
+{
+  "text": "Which ward had the highest Night shift portion of Nursing hours?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "which": "highest"
+  },
+  "options": [
+    "Ward A",
+    "Ward C",
+    "ICU",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ]
+}

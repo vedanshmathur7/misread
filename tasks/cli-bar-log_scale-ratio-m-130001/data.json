@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "medium",
+    "seed": 130001
+  },
+  "task_id": "cli-bar-log_scale-ratio-m-130001",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "CRP-equivalent marker — Night handover",
+  "x_name": "patient",
+  "x_label": "Patient",
+  "x": [
+    "Patient 1042",
+    "Patient 3315",
+    "Patient 4520",
+    "Patient 5093",
+    "Patient 6188",
+    "Patient 7741"
+  ],
+  "x_is_time": false,
+  "metric": "CRP-equivalent marker",
+  "unit": "ng/L",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "CRP-equivalent marker",
+      "values": [
+        415.0,
+        1470.0,
+        1080.0,
+        356.0,
+        629.0,
+        1010.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "CRP-equivalent marker (ng/L)"
+}

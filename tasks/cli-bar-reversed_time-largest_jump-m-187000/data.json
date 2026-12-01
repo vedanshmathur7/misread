@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "medium",
+    "seed": 187000
+  },
+  "task_id": "cli-bar-reversed_time-largest_jump-m-187000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: Respiratory rate (breaths/min)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ],
+  "x_is_time": true,
+  "metric": "Respiratory rate",
+  "unit": "breaths/min",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Respiratory rate",
+      "values": [
+        20,
+        17,
+        19,
+        15,
+        18,
+        16,
+        21,
+        19
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Respiratory rate (breaths/min)"
+}

@@ -1,0 +1,16 @@
+{
+  "kind": "label",
+  "value": "Q2 FY24",
+  "unit": "%",
+  "signed": false,
+  "options": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ]
+}

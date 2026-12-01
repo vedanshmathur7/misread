@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Systolic BP change from 02:00 to 10:00? Give the signed change in mmHg (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      1,
+      5
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "cross_count",
+    "difficulty": "easy",
+    "seed": 147000
+  },
+  "task_id": "ope-line-lookalike_colors-cross_count-e-147000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — peak season",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Chennai DC",
+      "values": [
+        17.0,
+        13.3,
+        13.7,
+        17.4,
+        17.6,
+        15.2
+      ]
+    },
+    {
+      "name": "Kolkata DC",
+      "values": [
+        21.1,
+        15.2,
+        11.2,
+        13.3,
+        14.0,
+        18.3
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

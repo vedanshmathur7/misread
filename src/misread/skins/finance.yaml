@@ -1,0 +1,32 @@
+# Finance skin: management reporting & investor decks (synthetic)
+name: finance
+display: "Finance — revenue, margins & growth"
+why_it_matters: >
+  Analysts and AI copilots summarise board decks and earnings charts. A misread truncated axis or dual axis
+  turns a 4% gain into a "doubling" in an AI-written summary that executives act on.
+time_axes:
+  - {name: month, label: "Month", labels: ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"]}
+  - {name: quarter, label: "Quarter", labels: ["Q1 FY24","Q2 FY24","Q3 FY24","Q4 FY24","Q1 FY25","Q2 FY25","Q3 FY25","Q4 FY25","Q1 FY26","Q2 FY26","Q3 FY26","Q4 FY26"]}
+entities: ["North", "South", "East", "West", "Central", "Online", "Exports"]
+categories: ["Retail", "Wholesale", "Enterprise", "SMB", "Government", "Partners", "Direct"]
+metrics:
+  - {name: "Revenue", unit: "₹ lakh", lo: 120, hi: 980, band: null, target: true, decimals: 0}
+  - {name: "Operating margin", unit: "%", lo: 4, hi: 38, band: null, target: true, decimals: 1}
+  - {name: "Customer churn", unit: "%", lo: 0.8, hi: 9.5, band: null, target: true, decimals: 1}
+  - {name: "New accounts", unit: "accounts", lo: 30, hi: 640, band: null, target: true, decimals: 0}
+additive:
+  - {name: "Revenue mix", unit: "₹ lakh", parts: ["Subscriptions", "Services", "Licences", "Hardware"], lo: 15, hi: 260, decimals: 0}
+  - {name: "Operating cost", unit: "₹ lakh", parts: ["Salaries", "Cloud", "Marketing", "Facilities"], lo: 10, hi: 210, decimals: 0}
+log_metrics:
+  - {name: "Monthly active users", unit: "users", lo: 300, hi: 4000000}
+  - {name: "API calls", unit: "calls", lo: 1000, hi: 90000000}
+title_templates:
+  - "{metric} by {context}"
+  - "{context} — {metric} ({unit})"
+contexts: ["region, FY26", "segment, board pack", "investor update", "monthly MIS", "quarterly review"]
+category_noun: segment
+entity_noun: region
+category_metrics:
+  - {name: "Revenue", unit: "₹ lakh", lo: 120, hi: 980, decimals: 0}
+  - {name: "Gross margin", unit: "%", lo: 18, hi: 64, decimals: 1}
+  - {name: "Pipeline value", unit: "₹ lakh", lo: 40, hi: 720, decimals: 0}

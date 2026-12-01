@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "medium",
+    "seed": 92001
+  },
+  "task_id": "fin-bar-reversed_time-largest_jump-m-92001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Revenue by segment, board pack",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Revenue",
+      "values": [
+        615,
+        461,
+        384,
+        352,
+        269,
+        389,
+        592,
+        698
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

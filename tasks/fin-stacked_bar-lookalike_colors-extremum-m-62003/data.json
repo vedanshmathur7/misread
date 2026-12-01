@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "medium",
+    "seed": 62003
+  },
+  "task_id": "fin-stacked_bar-lookalike_colors-extremum-m-62003",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Monthly MIS — Operating cost (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Operating cost",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Salaries",
+      "values": [
+        101,
+        209,
+        25,
+        137,
+        47,
+        207
+      ]
+    },
+    {
+      "name": "Cloud",
+      "values": [
+        12,
+        19,
+        95,
+        81,
+        165,
+        118
+      ]
+    },
+    {
+      "name": "Marketing",
+      "values": [
+        167,
+        30,
+        137,
+        95,
+        61,
+        70
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating cost (₹ lakh)"
+}

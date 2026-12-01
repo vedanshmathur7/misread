@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "threshold_count",
+    "difficulty": "easy",
+    "seed": 165000
+  },
+  "task_id": "ope-line-sparse_grid-threshold_count-e-165000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Units in stock — control tower",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Units in stock",
+      "values": [
+        450,
+        664,
+        301,
+        439,
+        460,
+        206
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "target",
+    "value": 470,
+    "label": "Target (470 units)"
+  },
+  "y_label": "Units in stock (units)"
+}

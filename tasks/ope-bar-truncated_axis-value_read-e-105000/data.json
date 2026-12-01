@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 105000
+  },
+  "task_id": "ope-bar-truncated_axis-value_read-e-105000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Control tower: Fill rate (%)",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-D18",
+    "SKU-E41"
+  ],
+  "x_is_time": false,
+  "metric": "Fill rate",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Fill rate",
+      "values": [
+        90.0,
+        87.8,
+        88.5,
+        95.3
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Fill rate (%)"
+}

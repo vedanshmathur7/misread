@@ -1,0 +1,18 @@
+{
+  "text": "Was Units in stock larger for SKU-B07 or for SKU-F02?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "x": [
+      0,
+      2
+    ]
+  },
+  "options": [
+    "SKU-B07",
+    "SKU-D18",
+    "SKU-F02",
+    "SKU-G56"
+  ]
+}

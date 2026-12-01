@@ -1,0 +1,12 @@
+{
+  "kind": "label",
+  "value": "W4",
+  "unit": "hours",
+  "signed": false,
+  "options": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ]
+}

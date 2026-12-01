@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Units in stock change from W1 to W4? Give the signed change in units (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      0,
+      3
+    ]
+  }
+}

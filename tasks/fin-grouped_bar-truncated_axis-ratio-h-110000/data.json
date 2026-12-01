@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "hard",
+    "seed": 110000
+  },
+  "task_id": "fin-grouped_bar-truncated_axis-ratio-h-110000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Region, FY26 — New accounts (accounts)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "North",
+      "values": [
+        564,
+        599,
+        622,
+        500,
+        415,
+        538,
+        385
+      ]
+    },
+    {
+      "name": "South",
+      "values": [
+        457,
+        495,
+        414,
+        371,
+        460,
+        383,
+        446
+      ]
+    },
+    {
+      "name": "East",
+      "values": [
+        528,
+        620,
+        454,
+        510,
+        468,
+        491,
+        410
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

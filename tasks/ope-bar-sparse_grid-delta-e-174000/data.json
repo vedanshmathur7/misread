@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 174000
+  },
+  "task_id": "ope-bar-sparse_grid-delta-e-174000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Units in stock — Q3 ops review",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Units in stock",
+      "values": [
+        697,
+        847,
+        732,
+        863,
+        708,
+        691
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

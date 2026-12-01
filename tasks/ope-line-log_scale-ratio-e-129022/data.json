@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "easy",
+    "seed": 129022
+  },
+  "task_id": "ope-line-log_scale-ratio-e-129022",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Control tower: Parcels scanned (parcels)",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Parcels scanned",
+  "unit": "parcels",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Parcels scanned",
+      "values": [
+        16300.0,
+        27000.0,
+        60500.0,
+        83200.0,
+        240000.0,
+        359000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Parcels scanned (parcels)"
+}

@@ -1,0 +1,61 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "medium",
+    "seed": 44000
+  },
+  "task_id": "fin-line-lookalike_colors-extremum-m-44000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Operating margin by region, FY26",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "North",
+      "values": [
+        26.8,
+        28.0,
+        21.6,
+        25.5,
+        33.4,
+        36.1,
+        30.7,
+        24.2
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        19.0,
+        20.7,
+        17.3,
+        13.5,
+        7.3,
+        5.4,
+        14.2,
+        4.4
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating margin (%)"
+}

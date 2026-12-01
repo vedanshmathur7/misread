@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Blood glucose change from Day 3 to Day 5? Give the signed change in mg/dL (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      2,
+      4
+    ]
+  }
+}

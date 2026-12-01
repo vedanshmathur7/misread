@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "medium",
+    "seed": 86000
+  },
+  "task_id": "fin-line-reversed_time-largest_jump-m-86000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Revenue by investor update",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Revenue",
+      "values": [
+        478,
+        427,
+        128,
+        373,
+        278,
+        466,
+        262,
+        333
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

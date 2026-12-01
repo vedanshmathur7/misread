@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "cross_count",
+    "difficulty": "hard",
+    "seed": 51002
+  },
+  "task_id": "ope-line-lookalike_colors-cross_count-h-51002",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Units in stock — peak season",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Chennai DC",
+      "values": [
+        686,
+        923,
+        559,
+        725,
+        1132,
+        1091,
+        1193,
+        948,
+        863,
+        724,
+        872
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        559,
+        1040,
+        741,
+        838,
+        1253,
+        957,
+        1059,
+        829,
+        961,
+        857,
+        987
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

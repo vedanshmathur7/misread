@@ -1,0 +1,15 @@
+{
+  "text": "For which day was Patient 1042's respiratory rate lowest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "which": "lowest"
+  },
+  "options": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4"
+  ]
+}

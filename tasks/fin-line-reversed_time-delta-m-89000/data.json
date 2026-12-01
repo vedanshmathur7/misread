@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 89000
+  },
+  "task_id": "fin-line-reversed_time-delta-m-89000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Customer churn by investor update",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_is_time": true,
+  "metric": "Customer churn",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Customer churn",
+      "values": [
+        6.5,
+        7.6,
+        8.4,
+        9.4,
+        8.4,
+        8.2,
+        6.1,
+        8.6
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Customer churn (%)"
+}

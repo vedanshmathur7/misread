@@ -1,0 +1,9 @@
+{
+  "text": "What was Kochi DC's avg. dispatch time for W1? Give the value in hours.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 2,
+    "x": 0
+  }
+}

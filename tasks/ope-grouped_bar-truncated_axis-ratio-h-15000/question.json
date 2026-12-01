@@ -1,0 +1,12 @@
+{
+  "text": "For W6, how many times larger was Pune DC's Units in stock than Hyderabad DC's? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "mode": "series",
+    "a": 0,
+    "b": 2,
+    "x": 5
+  }
+}

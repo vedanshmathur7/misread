@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 58001
+  },
+  "task_id": "cli-stacked_bar-lookalike_colors-value_read-e-58001",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Bed 12 monitoring: Nursing hours (hours)",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward A",
+    "Ward C",
+    "ICU",
+    "Maternity"
+  ],
+  "x_is_time": false,
+  "metric": "Nursing hours",
+  "unit": "hours",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Day shift",
+      "values": [
+        24,
+        59,
+        131,
+        68
+      ]
+    },
+    {
+      "name": "Night shift",
+      "values": [
+        101,
+        118,
+        112,
+        73
+      ]
+    },
+    {
+      "name": "Agency",
+      "values": [
+        99,
+        42,
+        132,
+        116
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Nursing hours (hours)"
+}

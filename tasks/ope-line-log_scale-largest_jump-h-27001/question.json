@@ -1,0 +1,21 @@
+{
+  "text": "Compared with the previous day, on which day did Backorder value increase by the largest absolute amount?",
+  "reasoning": "largest_jump",
+  "kind": "label",
+  "params": {
+    "series": 0
+  },
+  "options": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ]
+}

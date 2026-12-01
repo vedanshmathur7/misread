@@ -1,0 +1,21 @@
+{
+  "text": "Compared with the previous week, on which week did Avg. dispatch time increase by the largest absolute amount?",
+  "reasoning": "largest_jump",
+  "kind": "label",
+  "params": {
+    "series": 0
+  },
+  "options": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ]
+}

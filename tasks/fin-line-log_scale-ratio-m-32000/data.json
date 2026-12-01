@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "medium",
+    "seed": 32000
+  },
+  "task_id": "fin-line-log_scale-ratio-m-32000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Quarterly review — Monthly active users (users)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_is_time": true,
+  "metric": "Monthly active users",
+  "unit": "users",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Monthly active users",
+      "values": [
+        7680.0,
+        11400.0,
+        12700.0,
+        13800.0,
+        27600.0,
+        177000.0,
+        368000.0,
+        379000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Monthly active users (users)"
+}

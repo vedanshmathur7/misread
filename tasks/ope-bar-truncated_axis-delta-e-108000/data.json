@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 108000
+  },
+  "task_id": "ope-bar-truncated_axis-delta-e-108000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Units in stock — peak season",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Units in stock",
+      "values": [
+        1366,
+        1026,
+        1092,
+        1367,
+        810,
+        840
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Heart rate change from 02:00 to 14:00? Give the signed change in bpm (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      1,
+      7
+    ]
+  }
+}

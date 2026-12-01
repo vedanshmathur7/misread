@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "Government",
+  "unit": "₹ lakh",
+  "signed": false,
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Direct"
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 103000
+  },
+  "task_id": "cli-bar-truncated_axis-value_read-m-103000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Medication errors — Post-op review",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward B",
+    "Ward C",
+    "ICU",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ],
+  "x_is_time": false,
+  "metric": "Medication errors",
+  "unit": "incidents",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Medication errors",
+      "values": [
+        43,
+        31,
+        34,
+        40,
+        46,
+        37
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Medication errors (incidents)"
+}

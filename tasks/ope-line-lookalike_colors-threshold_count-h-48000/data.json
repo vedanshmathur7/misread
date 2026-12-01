@@ -1,0 +1,90 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "threshold_count",
+    "difficulty": "hard",
+    "seed": 48000
+  },
+  "task_id": "ope-line-lookalike_colors-threshold_count-h-48000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Q3 ops review: Open tickets (tickets)",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "Open tickets",
+  "unit": "tickets",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Chennai DC",
+      "values": [
+        267,
+        334,
+        324,
+        354,
+        167,
+        378,
+        246,
+        351,
+        283,
+        138,
+        35
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        155,
+        139,
+        75,
+        96,
+        258,
+        336,
+        332,
+        393,
+        108,
+        90,
+        159
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        142,
+        97,
+        31,
+        60,
+        95,
+        217,
+        260,
+        93,
+        282,
+        261,
+        245
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "target",
+    "value": 160,
+    "label": "Target (160 tickets)"
+  },
+  "y_label": "Open tickets (tickets)"
+}

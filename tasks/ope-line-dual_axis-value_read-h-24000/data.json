@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "dual_axis",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 24000
+  },
+  "task_id": "ope-line-dual_axis-value_read-h-24000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "On-time delivery — control tower",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        90.5,
+        88.5,
+        80.9,
+        79.9,
+        78.6,
+        74.8,
+        77.3,
+        84.8,
+        94.7,
+        91.0,
+        98.6
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        99.5,
+        99.2,
+        90.8,
+        88.5,
+        83.6,
+        79.5,
+        85.1,
+        95.7,
+        99.5,
+        99.5,
+        99.5
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

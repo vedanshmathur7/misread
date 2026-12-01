@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 90000
+  },
+  "task_id": "ope-line-reversed_time-delta-h-90000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — control tower",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Avg. dispatch time",
+      "values": [
+        21.8,
+        15.3,
+        11.5,
+        13.4,
+        8.7,
+        11.9,
+        16.8,
+        9.4,
+        10.8,
+        9.2,
+        15.9
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

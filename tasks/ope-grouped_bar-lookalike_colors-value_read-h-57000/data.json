@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 57000
+  },
+  "task_id": "ope-grouped_bar-lookalike_colors-value_read-h-57000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — control tower",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Pune DC",
+      "values": [
+        22.2,
+        16.1,
+        11.9,
+        15.5,
+        19.6,
+        24.8,
+        29.7
+      ]
+    },
+    {
+      "name": "Chennai DC",
+      "values": [
+        10.3,
+        2.6,
+        4.9,
+        7.9,
+        13.5,
+        16.5,
+        17.5
+      ]
+    },
+    {
+      "name": "Kochi DC",
+      "values": [
+        9.5,
+        2.1,
+        18.4,
+        15.8,
+        8.4,
+        13.3,
+        11.4
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

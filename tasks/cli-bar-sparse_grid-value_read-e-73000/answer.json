@@ -1,0 +1,7 @@
+{
+  "kind": "number",
+  "value": 5.1,
+  "unit": "days",
+  "signed": false,
+  "tolerance": 0.068
+}

@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "hard",
+    "seed": 15000
+  },
+  "task_id": "ope-grouped_bar-truncated_axis-ratio-h-15000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Units in stock — control tower",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Pune DC",
+      "values": [
+        1074,
+        1265,
+        1059,
+        982,
+        991,
+        1085,
+        950
+      ]
+    },
+    {
+      "name": "Chennai DC",
+      "values": [
+        1383,
+        1311,
+        1044,
+        826,
+        930,
+        867,
+        912
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        1003,
+        1120,
+        1184,
+        958,
+        968,
+        807,
+        813
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

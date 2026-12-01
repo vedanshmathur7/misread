@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "easy",
+    "seed": 61000
+  },
+  "task_id": "cli-stacked_bar-lookalike_colors-extremum-e-61000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Bed 12 monitoring: Admissions (patients)",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward A",
+    "Ward B",
+    "Ward C",
+    "Paeds"
+  ],
+  "x_is_time": false,
+  "metric": "Admissions",
+  "unit": "patients",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Emergency",
+      "values": [
+        50,
+        46,
+        37,
+        35
+      ]
+    },
+    {
+      "name": "Elective",
+      "values": [
+        20,
+        42,
+        18,
+        23
+      ]
+    },
+    {
+      "name": "Transfer",
+      "values": [
+        59,
+        45,
+        28,
+        59
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Admissions (patients)"
+}

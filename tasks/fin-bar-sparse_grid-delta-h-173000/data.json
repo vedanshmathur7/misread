@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 173000
+  },
+  "task_id": "fin-bar-sparse_grid-delta-h-173000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Investor update — New accounts (accounts)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "New accounts",
+      "values": [
+        406,
+        166,
+        140,
+        205,
+        151,
+        212,
+        309,
+        308,
+        285,
+        333,
+        201
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

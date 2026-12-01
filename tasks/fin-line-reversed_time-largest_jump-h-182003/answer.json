@@ -1,0 +1,19 @@
+{
+  "kind": "label",
+  "value": "Jun",
+  "unit": "%",
+  "signed": false,
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ]
+}

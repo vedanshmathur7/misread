@@ -1,0 +1,12 @@
+{
+  "kind": "label",
+  "value": "Day 2",
+  "unit": "breaths/min",
+  "signed": false,
+  "options": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4"
+  ]
+}

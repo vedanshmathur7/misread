@@ -1,0 +1,7 @@
+{
+  "kind": "number",
+  "value": 6.0,
+  "unit": "breaths/min",
+  "signed": true,
+  "tolerance": 0.88
+}

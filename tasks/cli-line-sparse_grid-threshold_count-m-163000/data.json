@@ -1,0 +1,53 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "threshold_count",
+    "difficulty": "medium",
+    "seed": 163000
+  },
+  "task_id": "cli-line-sparse_grid-threshold_count-m-163000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Bed 12 monitoring: Heart rate (bpm)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Heart rate",
+      "values": [
+        136,
+        49,
+        54,
+        103,
+        71,
+        45,
+        95,
+        45
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "band",
+    "lo": 60,
+    "hi": 100,
+    "label": "Normal range (60–100 bpm)"
+  },
+  "y_label": "Heart rate (bpm)"
+}

@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "easy",
+    "seed": 99003
+  },
+  "task_id": "ope-bar-truncated_axis-ratio-e-99003",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Network view: Units in stock (units)",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-C33",
+    "SKU-E41",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Units in stock",
+      "values": [
+        872,
+        1114,
+        1343,
+        908
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

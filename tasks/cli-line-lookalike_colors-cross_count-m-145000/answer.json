@@ -1,0 +1,6 @@
+{
+  "kind": "integer",
+  "value": 5,
+  "unit": "bpm",
+  "signed": false
+}

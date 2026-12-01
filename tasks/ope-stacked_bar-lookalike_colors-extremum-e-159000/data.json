@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "easy",
+    "seed": 159000
+  },
+  "task_id": "ope-stacked_bar-lookalike_colors-extremum-e-159000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Warehouse hours — peak season",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-C33",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Warehouse hours",
+  "unit": "hours",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Picking",
+      "values": [
+        166,
+        22,
+        130,
+        172
+      ]
+    },
+    {
+      "name": "Packing",
+      "values": [
+        39,
+        95,
+        143,
+        41
+      ]
+    },
+    {
+      "name": "Loading",
+      "values": [
+        135,
+        110,
+        102,
+        68
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Warehouse hours (hours)"
+}

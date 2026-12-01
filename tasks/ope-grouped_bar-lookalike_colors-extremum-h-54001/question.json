@@ -1,0 +1,18 @@
+{
+  "text": "For which day was Kolkata DC's avg. dispatch time lowest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "which": "lowest"
+  },
+  "options": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ]
+}

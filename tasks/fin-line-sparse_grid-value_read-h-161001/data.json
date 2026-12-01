@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 161001
+  },
+  "task_id": "fin-line-sparse_grid-value_read-h-161001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Region, FY26 — New accounts (accounts)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "New accounts",
+      "values": [
+        425,
+        498,
+        583,
+        607,
+        599,
+        613,
+        499,
+        558,
+        505,
+        438,
+        539
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 71000
+  },
+  "task_id": "fin-line-sparse_grid-delta-m-71000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Customer churn by monthly MIS",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_is_time": true,
+  "metric": "Customer churn",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Customer churn",
+      "values": [
+        6.5,
+        5.2,
+        6.0,
+        5.3,
+        4.8,
+        3.9,
+        2.1,
+        1.1
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Customer churn (%)"
+}

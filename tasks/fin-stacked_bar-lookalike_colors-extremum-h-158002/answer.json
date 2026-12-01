@@ -1,0 +1,15 @@
+{
+  "kind": "label",
+  "value": "Wholesale",
+  "unit": "₹ lakh",
+  "signed": false,
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ]
+}

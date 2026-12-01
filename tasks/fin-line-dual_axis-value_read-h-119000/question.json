@@ -1,0 +1,9 @@
+{
+  "text": "What was East's new accounts for Feb? Give the value in accounts.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 1
+  }
+}

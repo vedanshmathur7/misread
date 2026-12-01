@@ -1,0 +1,18 @@
+{
+  "text": "Which segment had the highest Licences portion of Revenue mix?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 2,
+    "which": "highest"
+  },
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ]
+}

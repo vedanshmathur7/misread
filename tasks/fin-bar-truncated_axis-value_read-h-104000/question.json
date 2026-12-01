@@ -1,0 +1,9 @@
+{
+  "text": "What was Revenue for Direct? Give the value in ₹ lakh.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 6
+  }
+}

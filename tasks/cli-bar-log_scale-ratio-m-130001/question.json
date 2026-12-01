@@ -1,0 +1,11 @@
+{
+  "text": "How many times larger was CRP-equivalent marker for Patient 4520 than for Patient 1042? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "mode": "x",
+    "a": 2,
+    "b": 0
+  }
+}

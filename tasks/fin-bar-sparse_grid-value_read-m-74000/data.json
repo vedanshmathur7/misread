@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 74000
+  },
+  "task_id": "fin-bar-sparse_grid-value_read-m-74000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Monthly MIS — Pipeline value (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Pipeline value",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Pipeline value",
+      "values": [
+        212,
+        403,
+        512,
+        597,
+        610,
+        625
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Pipeline value (₹ lakh)"
+}

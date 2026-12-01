@@ -1,0 +1,12 @@
+{
+  "kind": "label",
+  "value": "SKU-A12",
+  "unit": "hours",
+  "signed": false,
+  "options": [
+    "SKU-A12",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-G56"
+  ]
+}

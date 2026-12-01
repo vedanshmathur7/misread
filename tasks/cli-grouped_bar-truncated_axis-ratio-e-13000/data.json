@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "easy",
+    "seed": 13000
+  },
+  "task_id": "cli-grouped_bar-truncated_axis-ratio-e-13000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: Heart rate (bpm)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 1042",
+      "values": [
+        120,
+        121,
+        115,
+        137
+      ]
+    },
+    {
+      "name": "Patient 6188",
+      "values": [
+        117,
+        125,
+        115,
+        107
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Heart rate (bpm)"
+}

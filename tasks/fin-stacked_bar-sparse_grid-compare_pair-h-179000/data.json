@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "compare_pair",
+    "difficulty": "hard",
+    "seed": 179000
+  },
+  "task_id": "fin-stacked_bar-sparse_grid-compare_pair-h-179000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Investor update — Revenue mix (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Revenue mix",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Subscriptions",
+      "values": [
+        134,
+        30,
+        193,
+        163,
+        27,
+        227,
+        92
+      ]
+    },
+    {
+      "name": "Services",
+      "values": [
+        80,
+        214,
+        60,
+        83,
+        233,
+        88,
+        40
+      ]
+    },
+    {
+      "name": "Licences",
+      "values": [
+        249,
+        92,
+        195,
+        205,
+        216,
+        234,
+        152
+      ]
+    },
+    {
+      "name": "Hardware",
+      "values": [
+        213,
+        157,
+        175,
+        27,
+        145,
+        246,
+        97
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue mix (₹ lakh)"
+}

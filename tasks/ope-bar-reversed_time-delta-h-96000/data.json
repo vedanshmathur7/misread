@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 96000
+  },
+  "task_id": "ope-bar-reversed_time-delta-h-96000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Control tower: On-time delivery (%)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "On-time delivery",
+      "values": [
+        79.9,
+        74.8,
+        77.0,
+        75.7,
+        77.9,
+        76.7,
+        88.1,
+        74.7,
+        73.9,
+        82.6,
+        80.8
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

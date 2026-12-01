@@ -1,0 +1,9 @@
+{
+  "text": "On how many hours was Patient 3315's heart rate outside the normal range (60–100 bpm)?",
+  "reasoning": "threshold_count",
+  "kind": "integer",
+  "params": {
+    "series": 0,
+    "rule": "outside_band"
+  }
+}

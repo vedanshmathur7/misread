@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "threshold_count",
+    "difficulty": "medium",
+    "seed": 68000
+  },
+  "task_id": "fin-line-sparse_grid-threshold_count-m-68000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Quarterly review — Revenue (₹ lakh)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Revenue",
+      "values": [
+        690,
+        774,
+        563,
+        499,
+        423,
+        508,
+        587,
+        631
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "target",
+    "value": 610,
+    "label": "Target (610 ₹ lakh)"
+  },
+  "y_label": "Revenue (₹ lakh)"
+}

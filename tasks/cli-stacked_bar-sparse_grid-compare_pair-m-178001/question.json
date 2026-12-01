@@ -1,0 +1,20 @@
+{
+  "text": "Was the Night shift portion of Nursing hours larger for Ward C or for Maternity?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "x": [
+      1,
+      5
+    ]
+  },
+  "options": [
+    "Ward B",
+    "Ward C",
+    "ICU",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ]
+}

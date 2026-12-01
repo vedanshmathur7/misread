@@ -1,0 +1,11 @@
+{
+  "text": "How many times larger was Monthly active users for West than for Central? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "mode": "x",
+    "a": 2,
+    "b": 3
+  }
+}

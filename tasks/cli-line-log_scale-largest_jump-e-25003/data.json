@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "largest_jump",
+    "difficulty": "easy",
+    "seed": 25003
+  },
+  "task_id": "cli-line-log_scale-largest_jump-e-25003",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Viral load — Night handover",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Viral load",
+  "unit": "copies/mL",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Viral load",
+      "values": [
+        41.7,
+        58.8,
+        76.2,
+        361.0,
+        901.0,
+        1010.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Viral load (copies/mL)"
+}

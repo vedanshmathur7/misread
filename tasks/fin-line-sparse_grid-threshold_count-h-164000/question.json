@@ -1,0 +1,9 @@
+{
+  "text": "On how many months was Operating margin below the target of 7.5 %?",
+  "reasoning": "threshold_count",
+  "kind": "integer",
+  "params": {
+    "series": 0,
+    "rule": "below_target"
+  }
+}

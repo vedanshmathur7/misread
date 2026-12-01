@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "compare_pair",
+    "difficulty": "easy",
+    "seed": 82000
+  },
+  "task_id": "cli-stacked_bar-sparse_grid-compare_pair-e-82000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Admissions — Post-op review",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward A",
+    "Ward B",
+    "ICU",
+    "HDU"
+  ],
+  "x_is_time": false,
+  "metric": "Admissions",
+  "unit": "patients",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Emergency",
+      "values": [
+        8,
+        16,
+        59,
+        4
+      ]
+    },
+    {
+      "name": "Elective",
+      "values": [
+        29,
+        52,
+        38,
+        20
+      ]
+    },
+    {
+      "name": "Transfer",
+      "values": [
+        49,
+        21,
+        34,
+        13
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Admissions (patients)"
+}

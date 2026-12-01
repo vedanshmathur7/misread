@@ -1,0 +1,9 @@
+{
+  "text": "What was Patient 3315's heart rate for Day 2? Give the value in bpm.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 1
+  }
+}

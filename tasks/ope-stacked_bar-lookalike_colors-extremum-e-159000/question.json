@@ -1,0 +1,15 @@
+{
+  "text": "Which SKU had the lowest Loading portion of Warehouse hours?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 2,
+    "which": "lowest"
+  },
+  "options": [
+    "SKU-A12",
+    "SKU-C33",
+    "SKU-F02",
+    "SKU-G56"
+  ]
+}

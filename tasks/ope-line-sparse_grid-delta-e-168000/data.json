@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 168000
+  },
+  "task_id": "ope-line-sparse_grid-delta-e-168000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Weekly S&OP: Avg. dispatch time (hours)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Avg. dispatch time",
+      "values": [
+        10.9,
+        11.5,
+        12.4,
+        13.1,
+        8.4,
+        8.7
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

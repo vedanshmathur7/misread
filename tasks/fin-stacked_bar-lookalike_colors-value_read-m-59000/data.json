@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 59000
+  },
+  "task_id": "fin-stacked_bar-lookalike_colors-value_read-m-59000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Revenue mix by monthly MIS",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Revenue mix",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Subscriptions",
+      "values": [
+        224,
+        218,
+        166,
+        175,
+        83,
+        18
+      ]
+    },
+    {
+      "name": "Services",
+      "values": [
+        40,
+        255,
+        190,
+        243,
+        254,
+        225
+      ]
+    },
+    {
+      "name": "Licences",
+      "values": [
+        214,
+        219,
+        60,
+        200,
+        156,
+        159
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue mix (₹ lakh)"
+}

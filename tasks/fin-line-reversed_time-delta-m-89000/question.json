@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Customer churn change from Feb to Jun? Give the signed change in % (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      1,
+      5
+    ]
+  }
+}

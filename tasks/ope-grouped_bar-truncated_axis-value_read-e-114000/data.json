@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 114000
+  },
+  "task_id": "ope-grouped_bar-truncated_axis-value_read-e-114000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Peak season: Units in stock (units)",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Kolkata DC",
+      "values": [
+        1191,
+        1034,
+        831,
+        1343
+      ]
+    },
+    {
+      "name": "Kochi DC",
+      "values": [
+        1283,
+        932,
+        1075,
+        901
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

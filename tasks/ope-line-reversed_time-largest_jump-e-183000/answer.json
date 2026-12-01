@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "Sat",
+  "unit": "hours",
+  "signed": false,
+  "options": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ]
+}

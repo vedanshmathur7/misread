@@ -1,0 +1,9 @@
+{
+  "text": "What was Viral load for Patient 4520? Give the value in copies/mL.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 3
+  }
+}

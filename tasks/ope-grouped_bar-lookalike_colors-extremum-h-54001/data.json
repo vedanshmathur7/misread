@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "hard",
+    "seed": 54001
+  },
+  "task_id": "ope-grouped_bar-lookalike_colors-extremum-h-54001",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Network view: Avg. dispatch time (hours)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        20.7,
+        20.0,
+        20.8,
+        23.1,
+        23.3,
+        23.8,
+        20.7
+      ]
+    },
+    {
+      "name": "Kolkata DC",
+      "values": [
+        21.5,
+        20.0,
+        23.1,
+        25.8,
+        22.0,
+        27.8,
+        23.3
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        18.3,
+        24.4,
+        27.8,
+        22.5,
+        17.7,
+        23.1,
+        8.5
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

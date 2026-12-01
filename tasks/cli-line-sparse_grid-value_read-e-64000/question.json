@@ -1,0 +1,9 @@
+{
+  "text": "What was Blood glucose for 00:00? Give the value in mg/dL.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 0
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "cross_count",
+    "difficulty": "easy",
+    "seed": 49000
+  },
+  "task_id": "cli-line-lookalike_colors-cross_count-e-49000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Bed 12 monitoring: Systolic BP (mmHg)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Systolic BP",
+  "unit": "mmHg",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 2177",
+      "values": [
+        159,
+        149,
+        152,
+        125,
+        127,
+        136
+      ]
+    },
+    {
+      "name": "Patient 3315",
+      "values": [
+        168,
+        140,
+        144,
+        116,
+        134,
+        146
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Systolic BP (mmHg)"
+}

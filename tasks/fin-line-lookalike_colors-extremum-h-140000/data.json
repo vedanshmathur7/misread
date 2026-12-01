@@ -1,0 +1,86 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "hard",
+    "seed": 140000
+  },
+  "task_id": "fin-line-lookalike_colors-extremum-h-140000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Investor update — Revenue (₹ lakh)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "North",
+      "values": [
+        580,
+        579,
+        219,
+        153,
+        150,
+        252,
+        188,
+        204,
+        254,
+        144,
+        276
+      ]
+    },
+    {
+      "name": "East",
+      "values": [
+        502,
+        932,
+        871,
+        839,
+        776,
+        761,
+        967,
+        831,
+        966,
+        765,
+        646
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        734,
+        965,
+        953,
+        820,
+        745,
+        712,
+        704,
+        676,
+        531,
+        332,
+        694
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

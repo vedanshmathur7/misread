@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 94000
+  },
+  "task_id": "cli-bar-reversed_time-delta-e-94000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Blood glucose — Night handover",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Blood glucose",
+  "unit": "mg/dL",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Blood glucose",
+      "values": [
+        218,
+        204,
+        201,
+        242,
+        243,
+        260
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Blood glucose (mg/dL)"
+}

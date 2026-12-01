@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 186000
+  },
+  "task_id": "ope-line-reversed_time-delta-e-186000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Units in stock — control tower",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Units in stock",
+      "values": [
+        743,
+        795,
+        646,
+        701,
+        601,
+        529
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

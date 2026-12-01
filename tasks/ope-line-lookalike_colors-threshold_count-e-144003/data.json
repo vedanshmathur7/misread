@@ -1,0 +1,59 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "threshold_count",
+    "difficulty": "easy",
+    "seed": 144003
+  },
+  "task_id": "ope-line-lookalike_colors-threshold_count-e-144003",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Network view: Open tickets (tickets)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "Open tickets",
+  "unit": "tickets",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Pune DC",
+      "values": [
+        213,
+        272,
+        194,
+        182,
+        144,
+        60
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        260,
+        270,
+        256,
+        159,
+        116,
+        164
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "target",
+    "value": 170,
+    "label": "Target (170 tickets)"
+  },
+  "y_label": "Open tickets (tickets)"
+}

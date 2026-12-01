@@ -1,0 +1,9 @@
+{
+  "text": "On how many weeks was Jaipur DC's open tickets below the target of 160 tickets?",
+  "reasoning": "threshold_count",
+  "kind": "integer",
+  "params": {
+    "series": 2,
+    "rule": "below_target"
+  }
+}

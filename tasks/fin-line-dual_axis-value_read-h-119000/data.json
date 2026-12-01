@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "dual_axis",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 119000
+  },
+  "task_id": "fin-line-dual_axis-value_read-h-119000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Quarterly review — New accounts (accounts)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "East",
+      "values": [
+        271,
+        320,
+        389,
+        546,
+        462,
+        554,
+        385,
+        460,
+        494,
+        267,
+        364
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        347,
+        492,
+        541,
+        640,
+        557,
+        640,
+        528,
+        640,
+        620,
+        345,
+        411
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

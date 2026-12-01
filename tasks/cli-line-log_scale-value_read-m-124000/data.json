@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 124000
+  },
+  "task_id": "cli-line-log_scale-value_read-m-124000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Viral load — Post-op review",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ],
+  "x_is_time": true,
+  "metric": "Viral load",
+  "unit": "copies/mL",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Viral load",
+      "values": [
+        13600.0,
+        16300.0,
+        27900.0,
+        46600.0,
+        73400.0,
+        81300.0,
+        246000.0,
+        293000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Viral load (copies/mL)"
+}

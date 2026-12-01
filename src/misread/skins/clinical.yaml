@@ -1,0 +1,39 @@
+# Clinical skin: patient monitoring & hospital operations (synthetic, illustrative ranges only)
+name: clinical
+display: "Clinical — patient vitals & ward data"
+why_it_matters: >
+  Nurses, doctors and increasingly AI scribes/copilots read trend charts to decide escalation.
+  Misreading how many readings fell outside the normal range, or which patient is worse, is a patient-safety error.
+time_axes:
+  - {name: day, label: "Day", labels: ["Day 1","Day 2","Day 3","Day 4","Day 5","Day 6","Day 7","Day 8","Day 9","Day 10","Day 11","Day 12","Day 13","Day 14"]}
+  - {name: hour, label: "Time", labels: ["00:00","02:00","04:00","06:00","08:00","10:00","12:00","14:00","16:00","18:00","20:00","22:00"]}
+entities:   # used as series names (multi-series) or bar categories
+  - "Patient 1042"
+  - "Patient 2177"
+  - "Patient 3315"
+  - "Patient 4520"
+  - "Patient 5093"
+  - "Patient 6188"
+  - "Patient 7741"
+categories: ["Ward A", "Ward B", "Ward C", "ICU", "HDU", "Paeds", "Maternity"]
+metrics:
+  - {name: "Systolic BP", unit: "mmHg", lo: 85, hi: 185, band: [90, 140], decimals: 0}
+  - {name: "Heart rate", unit: "bpm", lo: 45, hi: 140, band: [60, 100], decimals: 0}
+  - {name: "Blood glucose", unit: "mg/dL", lo: 55, hi: 290, band: [70, 180], decimals: 0}
+  - {name: "Respiratory rate", unit: "breaths/min", lo: 8, hi: 34, band: [12, 20], decimals: 0}
+additive:   # stacked bars: parts of a whole per category
+  - {name: "Admissions", unit: "patients", parts: ["Emergency", "Elective", "Transfer", "Day-case"], lo: 4, hi: 60, decimals: 0}
+  - {name: "Nursing hours", unit: "hours", parts: ["Day shift", "Night shift", "Agency", "Overtime"], lo: 20, hi: 160, decimals: 0}
+log_metrics:  # values spanning orders of magnitude
+  - {name: "Viral load", unit: "copies/mL", lo: 40, hi: 900000}
+  - {name: "CRP-equivalent marker", unit: "ng/L", lo: 10, hi: 50000}
+title_templates:
+  - "{metric} — {context}"
+  - "{context}: {metric} ({unit})"
+contexts: ["Bed 12 monitoring", "Post-op review", "Step-down unit", "Night handover", "Week 3 audit"]
+category_noun: ward
+entity_noun: patient
+category_metrics:
+  - {name: "Avg. length of stay", unit: "days", lo: 1.5, hi: 11, decimals: 1}
+  - {name: "Bed occupancy", unit: "%", lo: 55, hi: 99, decimals: 0}
+  - {name: "Medication errors", unit: "incidents", lo: 2, hi: 48, decimals: 0}

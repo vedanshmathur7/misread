@@ -1,0 +1,18 @@
+{
+  "text": "Which SKU had the lowest Bulk portion of Shipments?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 2,
+    "which": "lowest"
+  },
+  "options": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ]
+}

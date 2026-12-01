@@ -1,0 +1,12 @@
+{
+  "kind": "label",
+  "value": "ICU",
+  "unit": "days",
+  "signed": false,
+  "options": [
+    "Ward A",
+    "ICU",
+    "Paeds",
+    "Maternity"
+  ]
+}

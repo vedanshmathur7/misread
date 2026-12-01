@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "hard",
+    "seed": 131000
+  },
+  "task_id": "fin-bar-log_scale-ratio-h-131000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Monthly active users by quarterly review",
+  "x_name": "region",
+  "x_label": "Region",
+  "x": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Central",
+    "Online",
+    "Exports"
+  ],
+  "x_is_time": false,
+  "metric": "Monthly active users",
+  "unit": "users",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Monthly active users",
+      "values": [
+        18600.0,
+        50000.0,
+        71100.0,
+        227000.0,
+        177000.0,
+        19100.0,
+        73900.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Monthly active users (users)"
+}

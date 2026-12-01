@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 64000
+  },
+  "task_id": "cli-line-sparse_grid-value_read-e-64000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Blood glucose — Post-op review",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Blood glucose",
+  "unit": "mg/dL",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Blood glucose",
+      "values": [
+        167,
+        141,
+        106,
+        85,
+        100,
+        107
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "band",
+    "lo": 70,
+    "hi": 180,
+    "label": "Normal range (70–180 mg/dL)"
+  },
+  "y_label": "Blood glucose (mg/dL)"
+}

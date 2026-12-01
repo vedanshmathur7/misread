@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "compare_pair",
+    "difficulty": "easy",
+    "seed": 180000
+  },
+  "task_id": "ope-stacked_bar-sparse_grid-compare_pair-e-180000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Network view: Warehouse hours (hours)",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Warehouse hours",
+  "unit": "hours",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Picking",
+      "values": [
+        170,
+        110,
+        46,
+        72
+      ]
+    },
+    {
+      "name": "Packing",
+      "values": [
+        141,
+        51,
+        43,
+        96
+      ]
+    },
+    {
+      "name": "Loading",
+      "values": [
+        89,
+        103,
+        97,
+        109
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Warehouse hours (hours)"
+}

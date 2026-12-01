@@ -1,0 +1,15 @@
+{
+  "text": "For which week was Hyderabad DC's avg. dispatch time lowest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "which": "lowest"
+  },
+  "options": [
+    "W1",
+    "W2",
+    "W3",
+    "W4"
+  ]
+}

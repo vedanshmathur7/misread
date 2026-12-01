@@ -1,0 +1,61 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "dual_axis",
+    "reasoning": "cross_count",
+    "difficulty": "medium",
+    "seed": 20000
+  },
+  "task_id": "fin-line-dual_axis-cross_count-m-20000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Customer churn by segment, board pack",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "Customer churn",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Central",
+      "values": [
+        6.0,
+        7.1,
+        6.9,
+        6.5,
+        6.1,
+        5.5,
+        7.5,
+        8.4
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        5.0,
+        5.8,
+        7.5,
+        7.5,
+        6.8,
+        4.1,
+        6.5,
+        9.2
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Customer churn (%)"
+}

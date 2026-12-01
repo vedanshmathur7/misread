@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "dual_axis",
+    "reasoning": "cross_count",
+    "difficulty": "easy",
+    "seed": 117000
+  },
+  "task_id": "ope-line-dual_axis-cross_count-e-117000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — peak season",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Kolkata DC",
+      "values": [
+        9.2,
+        7.9,
+        6.2,
+        10.4,
+        11.7,
+        10.6
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        5.5,
+        10.2,
+        9.4,
+        13.3,
+        9.6,
+        7.7
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

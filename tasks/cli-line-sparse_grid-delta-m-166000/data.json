@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 166000
+  },
+  "task_id": "cli-line-sparse_grid-delta-m-166000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Heart rate — Night handover",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Heart rate",
+      "values": [
+        108,
+        123,
+        115,
+        103,
+        94,
+        71,
+        84,
+        82
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Heart rate (bpm)"
+}

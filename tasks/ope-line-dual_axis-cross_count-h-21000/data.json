@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "dual_axis",
+    "reasoning": "cross_count",
+    "difficulty": "hard",
+    "seed": 21000
+  },
+  "task_id": "ope-line-dual_axis-cross_count-h-21000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Peak season: On-time delivery (%)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        88.7,
+        80.3,
+        74.1,
+        90.6,
+        92.0,
+        90.5,
+        87.1,
+        78.9,
+        93.2,
+        90.9,
+        83.0
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        91.5,
+        77.8,
+        72.0,
+        88.6,
+        94.0,
+        93.5,
+        89.5,
+        76.4,
+        90.7,
+        88.8,
+        85.1
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

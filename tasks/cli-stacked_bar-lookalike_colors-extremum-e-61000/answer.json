@@ -1,0 +1,12 @@
+{
+  "kind": "label",
+  "value": "Ward B",
+  "unit": "patients",
+  "signed": false,
+  "options": [
+    "Ward A",
+    "Ward B",
+    "Ward C",
+    "Paeds"
+  ]
+}

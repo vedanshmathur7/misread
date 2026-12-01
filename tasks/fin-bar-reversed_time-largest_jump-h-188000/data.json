@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "hard",
+    "seed": 188000
+  },
+  "task_id": "fin-bar-reversed_time-largest_jump-h-188000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Quarterly review — New accounts (accounts)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "New accounts",
+      "values": [
+        346,
+        261,
+        81,
+        114,
+        105,
+        32,
+        50,
+        235,
+        56,
+        41,
+        53
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

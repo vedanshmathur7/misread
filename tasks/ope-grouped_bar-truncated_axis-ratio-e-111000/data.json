@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "easy",
+    "seed": 111000
+  },
+  "task_id": "ope-grouped_bar-truncated_axis-ratio-e-111000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Control tower: Avg. dispatch time (hours)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        29.1,
+        23.9,
+        24.4,
+        23.9
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        24.5,
+        18.0,
+        27.2,
+        24.7
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

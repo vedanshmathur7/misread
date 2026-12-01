@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 9000
+  },
+  "task_id": "ope-bar-truncated_axis-value_read-h-9000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Q3 ops review: Fill rate (%)",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Fill rate",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Fill rate",
+      "values": [
+        94.0,
+        88.2,
+        93.8,
+        97.8,
+        97.7,
+        95.6,
+        95.7
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Fill rate (%)"
+}

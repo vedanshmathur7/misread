@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "medium",
+    "seed": 2000
+  },
+  "task_id": "fin-bar-truncated_axis-ratio-m-2000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Revenue (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Revenue",
+      "values": [
+        965,
+        752,
+        800,
+        617,
+        634,
+        803
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

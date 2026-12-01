@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 28000
+  },
+  "task_id": "cli-line-log_scale-value_read-e-28000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "CRP-equivalent marker — Bed 12 monitoring",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "CRP-equivalent marker",
+  "unit": "ng/L",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "CRP-equivalent marker",
+      "values": [
+        61.8,
+        239.0,
+        294.0,
+        1360.0,
+        2380.0,
+        4370.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "CRP-equivalent marker (ng/L)"
+}

@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "hard",
+    "seed": 36000
+  },
+  "task_id": "ope-bar-log_scale-ratio-h-36000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Parcels scanned — control tower",
+  "x_name": "distribution centre",
+  "x_label": "Distribution Centre",
+  "x": [
+    "Pune DC",
+    "Delhi DC",
+    "Chennai DC",
+    "Kolkata DC",
+    "Hyderabad DC",
+    "Jaipur DC",
+    "Kochi DC"
+  ],
+  "x_is_time": false,
+  "metric": "Parcels scanned",
+  "unit": "parcels",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Parcels scanned",
+      "values": [
+        8390.0,
+        20900.0,
+        11500.0,
+        66600.0,
+        55600.0,
+        82300.0,
+        34100.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Parcels scanned (parcels)"
+}

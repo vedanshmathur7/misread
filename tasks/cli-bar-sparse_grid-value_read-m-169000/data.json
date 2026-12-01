@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 169000
+  },
+  "task_id": "cli-bar-sparse_grid-value_read-m-169000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: Medication errors (incidents)",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward A",
+    "Ward B",
+    "Ward C",
+    "ICU",
+    "Paeds",
+    "Maternity"
+  ],
+  "x_is_time": false,
+  "metric": "Medication errors",
+  "unit": "incidents",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Medication errors",
+      "values": [
+        17,
+        14,
+        19,
+        28,
+        47,
+        45
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Medication errors (incidents)"
+}

@@ -1,0 +1,9 @@
+{
+  "text": "On how many days was Pune DC's open tickets below the target of 170 tickets?",
+  "reasoning": "threshold_count",
+  "kind": "integer",
+  "params": {
+    "series": 0,
+    "rule": "below_target"
+  }
+}

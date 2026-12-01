@@ -1,0 +1,10 @@
+{
+  "text": "On how many months was South's Customer churn higher than West's?",
+  "reasoning": "cross_count",
+  "kind": "integer",
+  "params": {
+    "series": 1,
+    "a": 0,
+    "b": 1
+  }
+}

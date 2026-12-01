@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 95000
+  },
+  "task_id": "fin-bar-reversed_time-delta-m-95000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Operating margin (%)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Operating margin",
+      "values": [
+        27.2,
+        27.1,
+        31.4,
+        31.8,
+        36.7,
+        37.9,
+        35.5,
+        36.1
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating margin (%)"
+}

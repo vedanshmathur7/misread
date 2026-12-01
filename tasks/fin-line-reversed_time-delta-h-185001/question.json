@@ -1,0 +1,12 @@
+{
+  "text": "By how much did Revenue change from Jan to Oct? Give the signed change in ₹ lakh (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      0,
+      9
+    ]
+  }
+}

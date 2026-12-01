@@ -1,0 +1,61 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "dual_axis",
+    "reasoning": "cross_count",
+    "difficulty": "medium",
+    "seed": 115000
+  },
+  "task_id": "cli-line-dual_axis-cross_count-m-115000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Step-down unit: Respiratory rate (breaths/min)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00",
+    "12:00",
+    "14:00"
+  ],
+  "x_is_time": true,
+  "metric": "Respiratory rate",
+  "unit": "breaths/min",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 1042",
+      "values": [
+        20,
+        16,
+        20,
+        15,
+        19,
+        16,
+        17,
+        20
+      ]
+    },
+    {
+      "name": "Patient 2177",
+      "values": [
+        22,
+        20,
+        22,
+        13,
+        16,
+        18,
+        20,
+        22
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Respiratory rate (breaths/min)"
+}

@@ -1,0 +1,9 @@
+{
+  "text": "What was Monthly active users for Q4 FY25? Give the value in users.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 7
+  }
+}

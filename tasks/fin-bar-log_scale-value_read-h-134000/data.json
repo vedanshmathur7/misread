@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 134000
+  },
+  "task_id": "fin-bar-log_scale-value_read-h-134000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Investor update — Monthly active users (users)",
+  "x_name": "region",
+  "x_label": "Region",
+  "x": [
+    "North",
+    "South",
+    "East",
+    "West",
+    "Central",
+    "Online",
+    "Exports"
+  ],
+  "x_is_time": false,
+  "metric": "Monthly active users",
+  "unit": "users",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Monthly active users",
+      "values": [
+        3680.0,
+        27100.0,
+        10700.0,
+        8010.0,
+        8560.0,
+        4480.0,
+        16200.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Monthly active users (users)"
+}

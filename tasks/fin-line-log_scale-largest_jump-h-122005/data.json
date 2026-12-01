@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "largest_jump",
+    "difficulty": "hard",
+    "seed": 122005
+  },
+  "task_id": "fin-line-log_scale-largest_jump-h-122005",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Monthly active users (users)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "Monthly active users",
+  "unit": "users",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Monthly active users",
+      "values": [
+        19300.0,
+        20400.0,
+        21700.0,
+        34400.0,
+        50300.0,
+        64400.0,
+        87800.0,
+        108000.0,
+        151000.0,
+        205000.0,
+        433000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Monthly active users (users)"
+}

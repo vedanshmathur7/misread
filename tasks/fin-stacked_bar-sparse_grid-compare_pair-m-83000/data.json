@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "compare_pair",
+    "difficulty": "medium",
+    "seed": 83000
+  },
+  "task_id": "fin-stacked_bar-sparse_grid-compare_pair-m-83000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Operating cost by region, FY26",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Operating cost",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Salaries",
+      "values": [
+        132,
+        68,
+        165,
+        84,
+        119,
+        141
+      ]
+    },
+    {
+      "name": "Cloud",
+      "values": [
+        187,
+        21,
+        11,
+        95,
+        40,
+        128
+      ]
+    },
+    {
+      "name": "Marketing",
+      "values": [
+        156,
+        162,
+        180,
+        152,
+        73,
+        139
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating cost (₹ lakh)"
+}

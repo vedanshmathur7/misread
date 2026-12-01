@@ -1,0 +1,12 @@
+{
+  "text": "For Tue, how many times larger was Delhi DC's Avg. dispatch time than Jaipur DC's? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "mode": "series",
+    "a": 0,
+    "b": 1,
+    "x": 1
+  }
+}

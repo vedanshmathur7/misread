@@ -1,0 +1,12 @@
+{
+  "text": "For Q2 FY24, how many times larger was North's New accounts than South's? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 2,
+    "mode": "series",
+    "a": 0,
+    "b": 1,
+    "x": 1
+  }
+}

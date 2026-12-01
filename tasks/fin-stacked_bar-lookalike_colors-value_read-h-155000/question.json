@@ -1,0 +1,9 @@
+{
+  "text": "What was the Hardware portion of Revenue mix for SMB? Give the value in ₹ lakh.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 3,
+    "x": 3
+  }
+}

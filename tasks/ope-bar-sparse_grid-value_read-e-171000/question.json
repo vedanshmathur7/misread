@@ -1,0 +1,9 @@
+{
+  "text": "What was Fill rate for SKU-F02? Give the value in %.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 3
+  }
+}

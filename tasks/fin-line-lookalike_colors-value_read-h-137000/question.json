@@ -1,0 +1,9 @@
+{
+  "text": "What was South's new accounts for Q2 FY26? Give the value in accounts.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 9
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 8000
+  },
+  "task_id": "fin-bar-truncated_axis-value_read-m-8000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Revenue by region, FY26",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners"
+  ],
+  "x_is_time": false,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Revenue",
+      "values": [
+        874,
+        920,
+        851,
+        928,
+        946,
+        824
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

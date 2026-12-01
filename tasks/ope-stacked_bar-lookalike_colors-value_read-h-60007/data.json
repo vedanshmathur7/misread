@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "stacked_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 60007
+  },
+  "task_id": "ope-stacked_bar-lookalike_colors-value_read-h-60007",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Shipments — control tower",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Shipments",
+  "unit": "orders",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Express",
+      "values": [
+        58,
+        415,
+        204,
+        467,
+        398,
+        346,
+        461
+      ]
+    },
+    {
+      "name": "Standard",
+      "values": [
+        422,
+        258,
+        337,
+        376,
+        450,
+        267,
+        85
+      ]
+    },
+    {
+      "name": "Bulk",
+      "values": [
+        217,
+        104,
+        319,
+        138,
+        289,
+        464,
+        66
+      ]
+    },
+    {
+      "name": "Returns",
+      "values": [
+        242,
+        474,
+        439,
+        388,
+        290,
+        166,
+        422
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Shipments (orders)"
+}

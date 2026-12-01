@@ -1,0 +1,9 @@
+{
+  "text": "What was the Elective portion of Admissions for Ward A? Give the value in patients.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 0
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "easy",
+    "seed": 52000
+  },
+  "task_id": "cli-grouped_bar-lookalike_colors-extremum-e-52000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Respiratory rate — Bed 12 monitoring",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4"
+  ],
+  "x_is_time": true,
+  "metric": "Respiratory rate",
+  "unit": "breaths/min",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 1042",
+      "values": [
+        23,
+        22,
+        27,
+        26
+      ]
+    },
+    {
+      "name": "Patient 5093",
+      "values": [
+        18,
+        17,
+        16,
+        17
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Respiratory rate (breaths/min)"
+}

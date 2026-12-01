@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "Fri",
+  "unit": "parcels",
+  "signed": false,
+  "options": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ]
+}

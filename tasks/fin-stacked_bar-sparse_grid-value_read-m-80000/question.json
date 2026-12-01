@@ -1,0 +1,9 @@
+{
+  "text": "What was the Services portion of Revenue mix for Enterprise? Give the value in ₹ lakh.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 2
+  }
+}

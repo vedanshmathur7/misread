@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "Government",
+  "unit": "%",
+  "signed": false,
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners"
+  ]
+}

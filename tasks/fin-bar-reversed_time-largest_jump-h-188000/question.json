@@ -1,0 +1,21 @@
+{
+  "text": "Compared with the previous month, on which month did New accounts increase by the largest absolute amount?",
+  "reasoning": "largest_jump",
+  "kind": "label",
+  "params": {
+    "series": 0
+  },
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "text": "Was the Loading portion of Warehouse hours larger for SKU-D18 or for SKU-E41?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 2,
+    "x": [
+      3,
+      4
+    ]
+  },
+  "options": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ]
+}

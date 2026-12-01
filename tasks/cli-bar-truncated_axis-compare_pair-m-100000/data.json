@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "compare_pair",
+    "difficulty": "medium",
+    "seed": 100000
+  },
+  "task_id": "cli-bar-truncated_axis-compare_pair-m-100000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Bed 12 monitoring: Bed occupancy (%)",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "Ward A",
+    "Ward B",
+    "Ward C",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ],
+  "x_is_time": false,
+  "metric": "Bed occupancy",
+  "unit": "%",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Bed occupancy",
+      "values": [
+        83,
+        83,
+        91,
+        98,
+        99,
+        82
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Bed occupancy (%)"
+}

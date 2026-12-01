@@ -1,0 +1,11 @@
+{
+  "text": "How many times larger was Avg. length of stay for Paeds than for HDU? Answer with a single number (it is greater than 1).",
+  "reasoning": "ratio",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "mode": "x",
+    "a": 3,
+    "b": 2
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "text": "Which ward had the highest Elective portion of Admissions?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "which": "highest"
+  },
+  "options": [
+    "Ward A",
+    "Ward B",
+    "Ward C",
+    "Paeds"
+  ]
+}

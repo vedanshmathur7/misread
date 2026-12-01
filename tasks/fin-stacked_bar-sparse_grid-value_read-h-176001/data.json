@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 176001
+  },
+  "task_id": "fin-stacked_bar-sparse_grid-value_read-h-176001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Investor update — Operating cost (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Operating cost",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Salaries",
+      "values": [
+        32,
+        209,
+        101,
+        41,
+        189,
+        192,
+        105
+      ]
+    },
+    {
+      "name": "Cloud",
+      "values": [
+        142,
+        163,
+        54,
+        22,
+        144,
+        62,
+        133
+      ]
+    },
+    {
+      "name": "Marketing",
+      "values": [
+        15,
+        146,
+        104,
+        57,
+        24,
+        206,
+        181
+      ]
+    },
+    {
+      "name": "Facilities",
+      "values": [
+        174,
+        128,
+        162,
+        122,
+        207,
+        142,
+        173
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating cost (₹ lakh)"
+}

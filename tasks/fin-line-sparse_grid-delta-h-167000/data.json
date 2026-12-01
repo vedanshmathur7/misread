@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 167000
+  },
+  "task_id": "fin-line-sparse_grid-delta-h-167000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Region, FY26 — Operating margin (%)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25",
+    "Q1 FY26",
+    "Q2 FY26",
+    "Q3 FY26"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Operating margin",
+      "values": [
+        18.5,
+        7.1,
+        5.4,
+        15.6,
+        15.9,
+        16.5,
+        10.1,
+        12.9,
+        7.7,
+        7.9,
+        5.6
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating margin (%)"
+}

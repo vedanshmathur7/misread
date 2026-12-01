@@ -1,0 +1,17 @@
+{
+  "text": "Which segment had the highest Cloud portion of Operating cost?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 1,
+    "which": "highest"
+  },
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Direct"
+  ]
+}

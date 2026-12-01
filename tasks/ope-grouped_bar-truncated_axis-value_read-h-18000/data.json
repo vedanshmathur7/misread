@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 18000
+  },
+  "task_id": "ope-grouped_bar-truncated_axis-value_read-h-18000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Weekly S&OP: Units in stock (units)",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7"
+  ],
+  "x_is_time": true,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Pune DC",
+      "values": [
+        924,
+        1182,
+        1321,
+        1233,
+        1300,
+        1207,
+        842
+      ]
+    },
+    {
+      "name": "Delhi DC",
+      "values": [
+        1005,
+        839,
+        1123,
+        1190,
+        990,
+        1257,
+        862
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        1088,
+        1196,
+        1093,
+        880,
+        1359,
+        819,
+        1389
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

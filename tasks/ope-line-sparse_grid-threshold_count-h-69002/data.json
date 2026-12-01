@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "threshold_count",
+    "difficulty": "hard",
+    "seed": 69002
+  },
+  "task_id": "ope-line-sparse_grid-threshold_count-h-69002",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Weekly S&OP: Open tickets (tickets)",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "Open tickets",
+  "unit": "tickets",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Open tickets",
+      "values": [
+        224,
+        122,
+        27,
+        44,
+        19,
+        78,
+        21,
+        201,
+        205,
+        215,
+        224
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "target",
+    "value": 65,
+    "label": "Target (65 tickets)"
+  },
+  "y_label": "Open tickets (tickets)"
+}

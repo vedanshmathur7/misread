@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "easy",
+    "seed": 189001
+  },
+  "task_id": "ope-bar-reversed_time-largest_jump-e-189001",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Network view: On-time delivery (%)",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "On-time delivery",
+      "values": [
+        79.5,
+        81.4,
+        88.7,
+        88.9,
+        89.4,
+        85.7
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

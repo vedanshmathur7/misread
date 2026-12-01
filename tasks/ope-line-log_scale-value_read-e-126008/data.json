@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 126008
+  },
+  "task_id": "ope-line-log_scale-value_read-e-126008",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Parcels scanned — weekly S&OP",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Parcels scanned",
+  "unit": "parcels",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Parcels scanned",
+      "values": [
+        16500.0,
+        83200.0,
+        117000.0,
+        580000.0,
+        1400000.0,
+        2080000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Parcels scanned (parcels)"
+}

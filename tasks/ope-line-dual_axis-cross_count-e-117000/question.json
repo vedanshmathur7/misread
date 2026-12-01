@@ -1,0 +1,10 @@
+{
+  "text": "On how many days was Kolkata DC's Avg. dispatch time higher than Hyderabad DC's?",
+  "reasoning": "cross_count",
+  "kind": "integer",
+  "params": {
+    "series": 0,
+    "a": 0,
+    "b": 1
+  }
+}

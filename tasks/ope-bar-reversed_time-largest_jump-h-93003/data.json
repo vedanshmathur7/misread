@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "largest_jump",
+    "difficulty": "hard",
+    "seed": 93003
+  },
+  "task_id": "ope-bar-reversed_time-largest_jump-h-93003",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — weekly S&OP",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Avg. dispatch time",
+      "values": [
+        11.3,
+        15.8,
+        21.0,
+        19.9,
+        15.2,
+        25.7,
+        24.2,
+        22.9,
+        28.1,
+        23.6,
+        20.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

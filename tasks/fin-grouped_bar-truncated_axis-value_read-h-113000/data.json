@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 113000
+  },
+  "task_id": "fin-grouped_bar-truncated_axis-value_read-h-113000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "New accounts by monthly MIS",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "West",
+      "values": [
+        584,
+        378,
+        478,
+        557,
+        612,
+        539,
+        407
+      ]
+    },
+    {
+      "name": "Online",
+      "values": [
+        440,
+        507,
+        506,
+        475,
+        499,
+        487,
+        450
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        546,
+        449,
+        393,
+        493,
+        627,
+        418,
+        517
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

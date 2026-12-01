@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "largest_jump",
+    "difficulty": "easy",
+    "seed": 123002
+  },
+  "task_id": "ope-line-log_scale-largest_jump-e-123002",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Network view: Parcels scanned (parcels)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "Parcels scanned",
+  "unit": "parcels",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Parcels scanned",
+      "values": [
+        7320.0,
+        11600.0,
+        30500.0,
+        100000.0,
+        249000.0,
+        335000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Parcels scanned (parcels)"
+}

@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "medium",
+    "seed": 148000
+  },
+  "task_id": "cli-grouped_bar-lookalike_colors-extremum-m-148000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: Heart rate (bpm)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Day 1",
+    "Day 2",
+    "Day 3",
+    "Day 4",
+    "Day 5"
+  ],
+  "x_is_time": true,
+  "metric": "Heart rate",
+  "unit": "bpm",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 1042",
+      "values": [
+        106,
+        99,
+        120,
+        103,
+        85
+      ]
+    },
+    {
+      "name": "Patient 3315",
+      "values": [
+        114,
+        116,
+        111,
+        116,
+        93
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Heart rate (bpm)"
+}

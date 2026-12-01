@@ -1,0 +1,9 @@
+{
+  "text": "What was Medication errors for HDU? Give the value in incidents.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 3
+  }
+}

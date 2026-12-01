@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "easy",
+    "seed": 141000
+  },
+  "task_id": "ope-line-lookalike_colors-extremum-e-141000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Open tickets — weekly S&OP",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Open tickets",
+  "unit": "tickets",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        144,
+        180,
+        194,
+        245,
+        275,
+        314
+      ]
+    },
+    {
+      "name": "Jaipur DC",
+      "values": [
+        132,
+        165,
+        188,
+        161,
+        156,
+        157
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Open tickets (tickets)"
+}

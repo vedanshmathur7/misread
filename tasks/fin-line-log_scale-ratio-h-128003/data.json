@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "ratio",
+    "difficulty": "hard",
+    "seed": 128003
+  },
+  "task_id": "fin-line-log_scale-ratio-h-128003",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Region, FY26 — API calls (calls)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "API calls",
+  "unit": "calls",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "API calls",
+      "values": [
+        2500000.0,
+        2930000.0,
+        3760000.0,
+        4870000.0,
+        6280000.0,
+        7860000.0,
+        16000000.0,
+        18900000.0,
+        43100000.0,
+        48200000.0,
+        54300000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "API calls (calls)"
+}

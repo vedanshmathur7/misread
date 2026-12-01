@@ -1,0 +1,9 @@
+{
+  "text": "What was Patient 5093's Systolic BP for 00:00? Give the value in mmHg.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 0
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "text": "Was Pipeline value larger for Retail or for Direct?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "x": [
+      0,
+      6
+    ]
+  },
+  "options": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ]
+}

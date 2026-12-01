@@ -1,0 +1,66 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 80000
+  },
+  "task_id": "fin-stacked_bar-sparse_grid-value_read-m-80000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Revenue mix (₹ lakh)",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Revenue mix",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Subscriptions",
+      "values": [
+        138,
+        133,
+        39,
+        239,
+        77,
+        219
+      ]
+    },
+    {
+      "name": "Services",
+      "values": [
+        233,
+        114,
+        247,
+        233,
+        211,
+        236
+      ]
+    },
+    {
+      "name": "Licences",
+      "values": [
+        106,
+        198,
+        55,
+        235,
+        53,
+        51
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue mix (₹ lakh)"
+}

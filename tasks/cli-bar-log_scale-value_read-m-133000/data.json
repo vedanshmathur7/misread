@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 133000
+  },
+  "task_id": "cli-bar-log_scale-value_read-m-133000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: Viral load (copies/mL)",
+  "x_name": "patient",
+  "x_label": "Patient",
+  "x": [
+    "Patient 1042",
+    "Patient 2177",
+    "Patient 3315",
+    "Patient 4520",
+    "Patient 5093",
+    "Patient 7741"
+  ],
+  "x_is_time": false,
+  "metric": "Viral load",
+  "unit": "copies/mL",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Viral load",
+      "values": [
+        282.0,
+        152.0,
+        123.0,
+        2160.0,
+        305.0,
+        175.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Viral load (copies/mL)"
+}

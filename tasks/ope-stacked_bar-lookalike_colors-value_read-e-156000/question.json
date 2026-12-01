@@ -1,0 +1,9 @@
+{
+  "text": "What was the Standard portion of Shipments for SKU-B07? Give the value in orders.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 0
+  }
+}

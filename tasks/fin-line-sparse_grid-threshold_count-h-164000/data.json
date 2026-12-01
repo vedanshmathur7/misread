@@ -1,0 +1,58 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "threshold_count",
+    "difficulty": "hard",
+    "seed": 164000
+  },
+  "task_id": "fin-line-sparse_grid-threshold_count-h-164000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — Operating margin (%)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Operating margin",
+      "values": [
+        18.3,
+        8.0,
+        13.1,
+        6.8,
+        15.4,
+        12.0,
+        4.0,
+        9.7,
+        24.9,
+        5.5,
+        4.3
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "target",
+    "value": 7.5,
+    "label": "Target (7.5 %)"
+  },
+  "y_label": "Operating margin (%)"
+}

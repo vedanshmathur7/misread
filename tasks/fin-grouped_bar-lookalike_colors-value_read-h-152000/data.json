@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 152000
+  },
+  "task_id": "fin-grouped_bar-lookalike_colors-value_read-h-152000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Operating margin by quarterly review",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+  ],
+  "x_is_time": true,
+  "metric": "Operating margin",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "South",
+      "values": [
+        24.3,
+        36.4,
+        38.0,
+        37.0,
+        37.4,
+        26.5,
+        26.1
+      ]
+    },
+    {
+      "name": "West",
+      "values": [
+        17.8,
+        14.8,
+        4.7,
+        4.3,
+        8.1,
+        23.8,
+        25.4
+      ]
+    },
+    {
+      "name": "Online",
+      "values": [
+        13.4,
+        4.4,
+        6.7,
+        5.5,
+        12.4,
+        24.3,
+        14.3
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Operating margin (%)"
+}

@@ -1,0 +1,18 @@
+{
+  "text": "Was Avg. length of stay larger for Ward A or for ICU?",
+  "reasoning": "compare_pair",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "x": [
+      0,
+      1
+    ]
+  },
+  "options": [
+    "Ward A",
+    "ICU",
+    "Paeds",
+    "Maternity"
+  ]
+}

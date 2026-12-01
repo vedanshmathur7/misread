@@ -1,0 +1,9 @@
+{
+  "text": "What was West's operating margin for Jan? Give the value in %.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 1,
+    "x": 0
+  }
+}

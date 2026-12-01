@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 30000
+  },
+  "task_id": "ope-line-log_scale-value_read-h-30000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Control tower: Parcels scanned (parcels)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "Parcels scanned",
+  "unit": "parcels",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Parcels scanned",
+      "values": [
+        2450.0,
+        2910.0,
+        3630.0,
+        4140.0,
+        6740.0,
+        8370.0,
+        9600.0,
+        35500.0,
+        36300.0,
+        44600.0,
+        62100.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Parcels scanned (parcels)"
+}

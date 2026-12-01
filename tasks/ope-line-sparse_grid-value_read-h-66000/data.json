@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 66000
+  },
+  "task_id": "ope-line-sparse_grid-value_read-h-66000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "On-time delivery — network view",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "On-time delivery",
+      "values": [
+        80.4,
+        78.0,
+        76.0,
+        76.0,
+        79.4,
+        82.1,
+        75.2,
+        76.6,
+        83.9,
+        84.2,
+        89.1
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

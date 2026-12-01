@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "extremum",
+    "difficulty": "hard",
+    "seed": 149000
+  },
+  "task_id": "fin-grouped_bar-lookalike_colors-extremum-h-149000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Monthly MIS — Revenue (₹ lakh)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "South",
+      "values": [
+        623,
+        764,
+        497,
+        767,
+        827,
+        629,
+        599
+      ]
+    },
+    {
+      "name": "West",
+      "values": [
+        630,
+        918,
+        557,
+        366,
+        224,
+        417,
+        259
+      ]
+    },
+    {
+      "name": "Central",
+      "values": [
+        380,
+        569,
+        730,
+        829,
+        768,
+        884,
+        794
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

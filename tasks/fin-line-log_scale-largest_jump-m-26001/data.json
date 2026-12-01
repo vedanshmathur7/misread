@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "log_scale",
+    "reasoning": "largest_jump",
+    "difficulty": "medium",
+    "seed": 26001
+  },
+  "task_id": "fin-line-log_scale-largest_jump-m-26001",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Region, FY26 — API calls (calls)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "API calls",
+  "unit": "calls",
+  "decimals": 0,
+  "value_scale": "log",
+  "stacked": false,
+  "series": [
+    {
+      "name": "API calls",
+      "values": [
+        169000.0,
+        178000.0,
+        828000.0,
+        1710000.0,
+        2630000.0,
+        3800000.0,
+        4970000.0,
+        11900000.0
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "API calls (calls)"
+}

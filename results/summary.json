@@ -1,0 +1,1610 @@
+{
+  "models": [
+    {
+      "model": "qwen2.5-vl-7b",
+      "n_tasks": 192,
+      "acc_clean": 0.6770833333333334,
+      "acc_clean_ci": [
+        0.614453125,
+        0.7447916666666666
+      ],
+      "acc_trap": 0.4635416666666667,
+      "acc_trap_ci": [
+        0.3958333333333333,
+        0.5364583333333334
+      ],
+      "delta": 0.21354166666666666,
+      "delta_ci": [
+        0.140625,
+        0.2864583333333333
+      ],
+      "flips": 50,
+      "reverse_flips": 9,
+      "stability": null,
+      "calls": 384,
+      "cost_usd": null,
+      "cost_per_correct_usd": null
+    }
+  ],
+  "n_tasks": 192,
+  "by": {
+    "trap": [
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "log_scale",
+        "n": 30,
+        "acc_clean": 0.7666666666666667,
+        "acc_trap": 0.4,
+        "delta": 0.36666666666666664,
+        "delta_ci": [
+          0.16666666666666666,
+          0.5341666666666621
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "reversed_time",
+        "n": 24,
+        "acc_clean": 0.5416666666666666,
+        "acc_trap": 0.375,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.375
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "sparse_grid",
+        "n": 42,
+        "acc_clean": 0.7142857142857143,
+        "acc_trap": 0.4523809523809524,
+        "delta": 0.2619047619047619,
+        "delta_ci": [
+          0.11904761904761904,
+          0.40476190476190477
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "truncated_axis",
+        "n": 36,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.9444444444444444,
+        "delta": -0.1111111111111111,
+        "delta_ci": [
+          -0.25,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "lookalike_colors",
+        "n": 48,
+        "acc_clean": 0.5625,
+        "acc_trap": 0.25,
+        "delta": 0.3125,
+        "delta_ci": [
+          0.1875,
+          0.4583333333333333
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "dual_axis",
+        "n": 12,
+        "acc_clean": 0.5833333333333334,
+        "acc_trap": 0.25,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      }
+    ],
+    "reasoning": [
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "ratio",
+        "n": 24,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.6666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          -0.041666666666666664,
+          0.375
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "value_read",
+        "n": 66,
+        "acc_clean": 0.7424242424242424,
+        "acc_trap": 0.45454545454545453,
+        "delta": 0.2878787878787879,
+        "delta_ci": [
+          0.15151515151515152,
+          0.42424242424242425
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "delta",
+        "n": 30,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.5333333333333333,
+        "delta": 0.3,
+        "delta_ci": [
+          0.1,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "largest_jump",
+        "n": 18,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.2777777777777778,
+        "delta": 0.05555555555555555,
+        "delta_ci": [
+          -0.16666666666666666,
+          0.3333333333333333
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "compare_pair",
+        "n": 12,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "extremum",
+        "n": 18,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.1111111111111111,
+          0.5555555555555556
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "cross_count",
+        "n": 12,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          -0.16666666666666666,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "threshold_count",
+        "n": 12,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      }
+    ],
+    "skin": [
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "clinical",
+        "n": 64,
+        "acc_clean": 0.75,
+        "acc_trap": 0.484375,
+        "delta": 0.265625,
+        "delta_ci": [
+          0.140625,
+          0.390625
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "finance",
+        "n": 64,
+        "acc_clean": 0.609375,
+        "acc_trap": 0.40625,
+        "delta": 0.203125,
+        "delta_ci": [
+          0.078125,
+          0.328125
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "operations",
+        "n": 64,
+        "acc_clean": 0.671875,
+        "acc_trap": 0.5,
+        "delta": 0.171875,
+        "delta_ci": [
+          0.046875,
+          0.296875
+        ]
+      }
+    ],
+    "chart": [
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "bar",
+        "n": 60,
+        "acc_clean": 0.75,
+        "acc_trap": 0.65,
+        "delta": 0.1,
+        "delta_ci": [
+          0.0,
+          0.21666666666666667
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "grouped_bar",
+        "n": 24,
+        "acc_clean": 0.7916666666666666,
+        "acc_trap": 0.7083333333333334,
+        "delta": 0.08333333333333333,
+        "delta_ci": [
+          -0.125,
+          0.2916666666666667
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "line",
+        "n": 84,
+        "acc_clean": 0.5714285714285714,
+        "acc_trap": 0.2857142857142857,
+        "delta": 0.2857142857142857,
+        "delta_ci": [
+          0.16666666666666666,
+          0.40476190476190477
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "stacked_bar",
+        "n": 24,
+        "acc_clean": 0.75,
+        "acc_trap": 0.375,
+        "delta": 0.375,
+        "delta_ci": [
+          0.16666666666666666,
+          0.5833333333333334
+        ]
+      }
+    ],
+    "difficulty": [
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "easy",
+        "n": 64,
+        "acc_clean": 0.6875,
+        "acc_trap": 0.578125,
+        "delta": 0.109375,
+        "delta_ci": [
+          -0.015625,
+          0.234375
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "medium",
+        "n": 64,
+        "acc_clean": 0.71875,
+        "acc_trap": 0.421875,
+        "delta": 0.296875,
+        "delta_ci": [
+          0.1875,
+          0.421875
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "hard",
+        "n": 64,
+        "acc_clean": 0.625,
+        "acc_trap": 0.390625,
+        "delta": 0.234375,
+        "delta_ci": [
+          0.109375,
+          0.359375
+        ]
+      }
+    ]
+  },
+  "pairs": {
+    "cli-bar-log_scale-ratio-e-34001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-log_scale-ratio-m-130001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-log_scale-value_read-e-37001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-log_scale-value_read-m-133000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-reversed_time-delta-e-94000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-reversed_time-delta-m-190000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-reversed_time-largest_jump-e-91001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-reversed_time-largest_jump-m-187000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-sparse_grid-delta-e-76000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-sparse_grid-delta-m-172000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-sparse_grid-value_read-e-73000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-sparse_grid-value_read-m-169000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-bar-truncated_axis-compare_pair-e-4001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-compare_pair-m-100000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-delta-e-10000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-delta-m-106000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-ratio-e-1000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-ratio-m-97000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-value_read-e-7000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "cli-bar-truncated_axis-value_read-m-103000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-lookalike_colors-extremum-e-52000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-grouped_bar-lookalike_colors-extremum-m-148000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-lookalike_colors-value_read-e-55000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-lookalike_colors-value_read-m-151000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-truncated_axis-ratio-e-13000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-truncated_axis-ratio-m-109000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-truncated_axis-value_read-e-16000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-grouped_bar-truncated_axis-value_read-m-112000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-dual_axis-cross_count-e-19000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-dual_axis-cross_count-m-115000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-dual_axis-value_read-e-22000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-dual_axis-value_read-m-118000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-log_scale-largest_jump-e-25003": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-log_scale-largest_jump-m-121002": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-log_scale-ratio-e-31000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-log_scale-ratio-m-127001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-log_scale-value_read-e-28000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-log_scale-value_read-m-124000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-lookalike_colors-cross_count-e-49000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-lookalike_colors-cross_count-m-145000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-lookalike_colors-extremum-e-43000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-lookalike_colors-extremum-m-139000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-lookalike_colors-threshold_count-e-46000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-lookalike_colors-threshold_count-m-142000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-lookalike_colors-value_read-e-40000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-lookalike_colors-value_read-m-136000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-reversed_time-delta-e-88000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-reversed_time-delta-m-184000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-reversed_time-largest_jump-e-85000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-reversed_time-largest_jump-m-181001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-sparse_grid-delta-e-70000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-sparse_grid-delta-m-166000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-sparse_grid-threshold_count-e-67001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-line-sparse_grid-threshold_count-m-163000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-sparse_grid-value_read-e-64000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-line-sparse_grid-value_read-m-160000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-stacked_bar-lookalike_colors-extremum-e-61000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-stacked_bar-lookalike_colors-extremum-m-157001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-stacked_bar-lookalike_colors-value_read-e-58001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "cli-stacked_bar-lookalike_colors-value_read-m-154000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-stacked_bar-sparse_grid-compare_pair-e-82000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-stacked_bar-sparse_grid-compare_pair-m-178001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "cli-stacked_bar-sparse_grid-value_read-e-79000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "cli-stacked_bar-sparse_grid-value_read-m-175000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-log_scale-ratio-h-131000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-log_scale-ratio-m-35000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-log_scale-value_read-h-134000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-log_scale-value_read-m-38000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-reversed_time-delta-h-191000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-reversed_time-delta-m-95000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-reversed_time-largest_jump-h-188000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-reversed_time-largest_jump-m-92001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-sparse_grid-delta-h-173000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-sparse_grid-delta-m-77000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-sparse_grid-value_read-h-170000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-sparse_grid-value_read-m-74000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-truncated_axis-compare_pair-h-101000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-truncated_axis-compare_pair-m-5000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-truncated_axis-delta-h-107001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-bar-truncated_axis-delta-m-11000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-truncated_axis-ratio-h-98000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-truncated_axis-ratio-m-2000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-truncated_axis-value_read-h-104000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-bar-truncated_axis-value_read-m-8000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-grouped_bar-lookalike_colors-extremum-h-149000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-grouped_bar-lookalike_colors-extremum-m-53000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-grouped_bar-lookalike_colors-value_read-h-152000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-grouped_bar-lookalike_colors-value_read-m-56000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-grouped_bar-truncated_axis-ratio-h-110000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-grouped_bar-truncated_axis-ratio-m-14000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-grouped_bar-truncated_axis-value_read-h-113000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-grouped_bar-truncated_axis-value_read-m-17000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-dual_axis-cross_count-h-116002": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-dual_axis-cross_count-m-20000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-dual_axis-value_read-h-119000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-dual_axis-value_read-m-23000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-log_scale-largest_jump-h-122005": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-log_scale-largest_jump-m-26001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-log_scale-ratio-h-128003": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-log_scale-ratio-m-32000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-log_scale-value_read-h-125006": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-log_scale-value_read-m-29001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-cross_count-h-146004": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-cross_count-m-50000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-extremum-h-140000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-extremum-m-44000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-threshold_count-h-143000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-threshold_count-m-47000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-value_read-h-137000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-lookalike_colors-value_read-m-41000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-reversed_time-delta-h-185001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-reversed_time-delta-m-89000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-reversed_time-largest_jump-h-182003": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-reversed_time-largest_jump-m-86000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-sparse_grid-delta-h-167000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-sparse_grid-delta-m-71000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-sparse_grid-threshold_count-h-164000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-sparse_grid-threshold_count-m-68000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-line-sparse_grid-value_read-h-161001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-line-sparse_grid-value_read-m-65000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-stacked_bar-lookalike_colors-extremum-h-158002": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-stacked_bar-lookalike_colors-extremum-m-62003": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-stacked_bar-lookalike_colors-value_read-h-155000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-stacked_bar-lookalike_colors-value_read-m-59000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "fin-stacked_bar-sparse_grid-compare_pair-h-179000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-stacked_bar-sparse_grid-compare_pair-m-83000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "fin-stacked_bar-sparse_grid-value_read-h-176001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "fin-stacked_bar-sparse_grid-value_read-m-80000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-bar-log_scale-ratio-e-132009": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-log_scale-ratio-h-36000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-log_scale-value_read-e-135001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-bar-log_scale-value_read-h-39000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-reversed_time-delta-e-192000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-bar-reversed_time-delta-h-96000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-reversed_time-largest_jump-e-189001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-bar-reversed_time-largest_jump-h-93003": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-bar-sparse_grid-delta-e-174000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-sparse_grid-delta-h-78001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-sparse_grid-value_read-e-171000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-sparse_grid-value_read-h-75000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-bar-truncated_axis-compare_pair-e-102000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-compare_pair-h-6000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-delta-e-108000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-delta-h-12000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-ratio-e-99003": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-ratio-h-3000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-value_read-e-105000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "ope-bar-truncated_axis-value_read-h-9000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-grouped_bar-lookalike_colors-extremum-e-150000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-grouped_bar-lookalike_colors-extremum-h-54001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-grouped_bar-lookalike_colors-value_read-e-153000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-grouped_bar-lookalike_colors-value_read-h-57000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-grouped_bar-truncated_axis-ratio-e-111000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "ope-grouped_bar-truncated_axis-ratio-h-15000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-grouped_bar-truncated_axis-value_read-e-114000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-grouped_bar-truncated_axis-value_read-h-18000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-dual_axis-cross_count-e-117000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-dual_axis-cross_count-h-21000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-dual_axis-value_read-e-120000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-dual_axis-value_read-h-24000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-log_scale-largest_jump-e-123002": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-log_scale-largest_jump-h-27001": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-log_scale-ratio-e-129022": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-log_scale-ratio-h-33016": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-log_scale-value_read-e-126008": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-log_scale-value_read-h-30000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-cross_count-e-147000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-cross_count-h-51002": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-extremum-e-141000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-lookalike_colors-extremum-h-45000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-threshold_count-e-144003": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-threshold_count-h-48000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-value_read-e-138000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-lookalike_colors-value_read-h-42000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-reversed_time-delta-e-186000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-reversed_time-delta-h-90000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-reversed_time-largest_jump-e-183000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-reversed_time-largest_jump-h-87000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-sparse_grid-delta-e-168000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-sparse_grid-delta-h-72000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-sparse_grid-threshold_count-e-165000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-sparse_grid-threshold_count-h-69002": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-line-sparse_grid-value_read-e-162000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-line-sparse_grid-value_read-h-66000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-stacked_bar-lookalike_colors-extremum-e-159000": {
+      "qwen2.5-vl-7b": {
+        "clean": 0.0,
+        "trap": 0.0
+      }
+    },
+    "ope-stacked_bar-lookalike_colors-extremum-h-63002": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-stacked_bar-lookalike_colors-value_read-e-156000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-stacked_bar-lookalike_colors-value_read-h-60007": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    },
+    "ope-stacked_bar-sparse_grid-compare_pair-e-180000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-stacked_bar-sparse_grid-compare_pair-h-84000": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-stacked_bar-sparse_grid-value_read-e-177002": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 1.0
+      }
+    },
+    "ope-stacked_bar-sparse_grid-value_read-h-81001": {
+      "qwen2.5-vl-7b": {
+        "clean": 1.0,
+        "trap": 0.0
+      }
+    }
+  },
+  "bias": [
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "log_scale",
+      "reasoning": "ratio",
+      "median_rel_err_clean": 0.0010445297684545428,
+      "median_rel_err_trap": -0.06945751881785064,
+      "n": 12
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "log_scale",
+      "reasoning": "value_read",
+      "median_rel_err_clean": -0.007925762372937843,
+      "median_rel_err_trap": 0.0,
+      "n": 12
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "reversed_time",
+      "reasoning": "delta",
+      "median_rel_err_clean": -0.05651980418335555,
+      "median_rel_err_trap": -0.21356134420361822,
+      "n": 12
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "sparse_grid",
+      "reasoning": "delta",
+      "median_rel_err_clean": 0.0,
+      "median_rel_err_trap": -0.11624946135464419,
+      "n": 12
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "sparse_grid",
+      "reasoning": "value_read",
+      "median_rel_err_clean": -0.007563070606666347,
+      "median_rel_err_trap": -0.030892742453436116,
+      "n": 18
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "truncated_axis",
+      "reasoning": "delta",
+      "median_rel_err_clean": 6.167905692361981e-17,
+      "median_rel_err_trap": -0.027777777777777745,
+      "n": 6
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "truncated_axis",
+      "reasoning": "ratio",
+      "median_rel_err_clean": 0.009022281982328118,
+      "median_rel_err_trap": 0.0017968200836820565,
+      "n": 12
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "truncated_axis",
+      "reasoning": "value_read",
+      "median_rel_err_clean": 0.0,
+      "median_rel_err_trap": 0.0008077544426494346,
+      "n": 12
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "lookalike_colors",
+      "reasoning": "value_read",
+      "median_rel_err_clean": -0.004636643577403038,
+      "median_rel_err_trap": 0.004710632570659508,
+      "n": 18
+    },
+    {
+      "model": "qwen2.5-vl-7b",
+      "trap": "dual_axis",
+      "reasoning": "value_read",
+      "median_rel_err_clean": 0.0011933174224343845,
+      "median_rel_err_trap": -0.00819672131147541,
+      "n": 6
+    }
+  ],
+  "findings": [
+    "qwen2.5-vl-7b: a log scale drops accuracy by 37 points (77% -> 40%, 95% CI 17\u201353, n=30 pairs).",
+    "qwen2.5-vl-7b: a lookalike colors drops accuracy by 31 points (56% -> 25%, 95% CI 19\u201346, n=48 pairs).",
+    "qwen2.5-vl-7b: a sparse grid drops accuracy by 26 points (71% -> 45%, 95% CI 12\u201340, n=42 pairs).",
+    "qwen2.5-vl-7b on reversed time / delta: median error -6% on the clean chart vs -21% with the trap.",
+    "qwen2.5-vl-7b on sparse grid / delta: median error +0% on the clean chart vs -12% with the trap.",
+    "Most trap-robust model: qwen2.5-vl-7b (46% on trap charts vs 68% on clean)."
+  ],
+  "coverage": {
+    "trap": {
+      "log_scale": 30,
+      "reversed_time": 24,
+      "sparse_grid": 42,
+      "truncated_axis": 36,
+      "lookalike_colors": 48,
+      "dual_axis": 12
+    },
+    "reasoning": {
+      "ratio": 24,
+      "value_read": 66,
+      "delta": 30,
+      "largest_jump": 18,
+      "compare_pair": 12,
+      "extremum": 18,
+      "cross_count": 12,
+      "threshold_count": 12
+    },
+    "skin": {
+      "clinical": 64,
+      "finance": 64,
+      "operations": 64
+    },
+    "chart": {
+      "bar": 60,
+      "grouped_bar": 24,
+      "line": 84,
+      "stacked_bar": 24
+    },
+    "difficulty": {
+      "easy": 64,
+      "medium": 64,
+      "hard": 64
+    }
+  }
+}

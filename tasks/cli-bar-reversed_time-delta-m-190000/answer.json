@@ -1,0 +1,7 @@
+{
+  "kind": "number",
+  "value": 11.0,
+  "unit": "mmHg",
+  "signed": true,
+  "tolerance": 4.0
+}

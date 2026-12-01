@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 162000
+  },
+  "task_id": "ope-line-sparse_grid-value_read-e-162000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Avg. dispatch time — network view",
+  "x_name": "week",
+  "x_label": "Week",
+  "x": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6"
+  ],
+  "x_is_time": true,
+  "metric": "Avg. dispatch time",
+  "unit": "hours",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Avg. dispatch time",
+      "values": [
+        17.2,
+        17.1,
+        15.6,
+        17.3,
+        15.2,
+        19.6
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. dispatch time (hours)"
+}

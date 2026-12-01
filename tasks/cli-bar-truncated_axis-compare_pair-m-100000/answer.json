@@ -1,0 +1,14 @@
+{
+  "kind": "label",
+  "value": "HDU",
+  "unit": "%",
+  "signed": false,
+  "options": [
+    "Ward A",
+    "Ward B",
+    "Ward C",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ]
+}

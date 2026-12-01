@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "grouped_bar",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "medium",
+    "seed": 56000
+  },
+  "task_id": "fin-grouped_bar-lookalike_colors-value_read-m-56000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Revenue by investor update",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ],
+  "x_is_time": true,
+  "metric": "Revenue",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Central",
+      "values": [
+        658,
+        564,
+        576,
+        454,
+        453
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        504,
+        610,
+        565,
+        648,
+        754
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Revenue (₹ lakh)"
+}

@@ -1,0 +1,9 @@
+{
+  "text": "What was New accounts for Mar? Give the value in accounts.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 2
+  }
+}

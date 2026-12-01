@@ -1,0 +1,22 @@
+{
+  "text": "For which week was Jaipur DC's on-time delivery lowest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 2,
+    "which": "lowest"
+  },
+  "options": [
+    "W1",
+    "W2",
+    "W3",
+    "W4",
+    "W5",
+    "W6",
+    "W7",
+    "W8",
+    "W9",
+    "W10",
+    "W11"
+  ]
+}

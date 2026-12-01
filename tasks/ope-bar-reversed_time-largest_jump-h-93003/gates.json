@@ -1,0 +1,35 @@
+{
+  "G1_schema": {
+    "pass": true,
+    "detail": ""
+  },
+  "G2_data_first": {
+    "pass": true,
+    "detail": "hash of data.json unchanged after rendering"
+  },
+  "G3_two_solvers": {
+    "pass": true,
+    "detail": "solver1='W6' solver2='W6'"
+  },
+  "G4_render_matches": {
+    "pass": true,
+    "detail": "colours, order, OCR ok",
+    "ocr": "all printed labels read back by OCR"
+  },
+  "G5_perceptual": {
+    "pass": true,
+    "detail": "robust to \u00b15.0px; tol=None"
+  },
+  "G6_grounding": {
+    "pass": true,
+    "detail": "question grounded in image"
+  },
+  "G7_determinism": {
+    "pass": true,
+    "detail": "byte-identical re-render"
+  },
+  "G8_checker_selftest": {
+    "pass": true,
+    "detail": "4 probes ok"
+  }
+}

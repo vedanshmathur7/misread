@@ -1,0 +1,86 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 42000
+  },
+  "task_id": "ope-line-lookalike_colors-value_read-h-42000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "On-time delivery — Q3 ops review",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        92.3,
+        95.3,
+        96.2,
+        95.5,
+        92.0,
+        93.6,
+        94.3,
+        81.1,
+        77.5,
+        74.1,
+        73.7
+      ]
+    },
+    {
+      "name": "Chennai DC",
+      "values": [
+        79.2,
+        76.4,
+        79.6,
+        89.9,
+        80.5,
+        81.2,
+        76.5,
+        75.4,
+        76.9,
+        76.0,
+        72.6
+      ]
+    },
+    {
+      "name": "Hyderabad DC",
+      "values": [
+        91.3,
+        82.1,
+        87.6,
+        82.1,
+        83.2,
+        82.2,
+        73.9,
+        74.3,
+        73.3,
+        77.2,
+        86.9
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

@@ -1,0 +1,17 @@
+{
+  "text": "For which hour was Patient 3315's Systolic BP lowest?",
+  "reasoning": "extremum",
+  "kind": "label",
+  "params": {
+    "series": 0,
+    "which": "lowest"
+  },
+  "options": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ]
+}

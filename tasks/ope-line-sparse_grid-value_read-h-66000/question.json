@@ -1,0 +1,9 @@
+{
+  "text": "What was On-time delivery for W6? Give the value in %.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 5
+  }
+}

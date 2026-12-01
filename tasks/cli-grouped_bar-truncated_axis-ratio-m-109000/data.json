@@ -1,0 +1,52 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "grouped_bar",
+    "trap": "truncated_axis",
+    "reasoning": "ratio",
+    "difficulty": "medium",
+    "seed": 109000
+  },
+  "task_id": "cli-grouped_bar-truncated_axis-ratio-m-109000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Blood glucose — Bed 12 monitoring",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00"
+  ],
+  "x_is_time": true,
+  "metric": "Blood glucose",
+  "unit": "mg/dL",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Patient 2177",
+      "values": [
+        285,
+        250,
+        204,
+        232,
+        210
+      ]
+    },
+    {
+      "name": "Patient 5093",
+      "values": [
+        269,
+        224,
+        226,
+        227,
+        269
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Blood glucose (mg/dL)"
+}

@@ -1,0 +1,19 @@
+{
+  "kind": "label",
+  "value": "Wed 2",
+  "unit": "₹",
+  "signed": false,
+  "options": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat",
+    "Sun",
+    "Mon 2",
+    "Tue 2",
+    "Wed 2",
+    "Thu 2"
+  ]
+}

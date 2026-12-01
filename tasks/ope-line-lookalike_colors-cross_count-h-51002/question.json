@@ -1,0 +1,10 @@
+{
+  "text": "On how many days was Chennai DC's Units in stock higher than Jaipur DC's?",
+  "reasoning": "cross_count",
+  "kind": "integer",
+  "params": {
+    "series": 0,
+    "a": 0,
+    "b": 1
+  }
+}

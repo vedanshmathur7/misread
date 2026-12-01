@@ -1,0 +1,32 @@
+# Operations skin: warehouse, logistics & service KPIs (synthetic)
+name: operations
+display: "Operations — inventory, logistics & SLAs"
+why_it_matters: >
+  Ops agents increasingly read dashboard screenshots to trigger reorders and escalations.
+  Missing how many days stock fell below the reorder line means stock-outs; misreading SLA trends means missed penalties.
+time_axes:
+  - {name: week, label: "Week", labels: ["W1","W2","W3","W4","W5","W6","W7","W8","W9","W10","W11","W12","W13","W14"]}
+  - {name: day, label: "Day", labels: ["Mon","Tue","Wed","Thu","Fri","Sat","Sun","Mon 2","Tue 2","Wed 2","Thu 2","Fri 2"]}
+entities: ["Pune DC", "Delhi DC", "Chennai DC", "Kolkata DC", "Hyderabad DC", "Jaipur DC", "Kochi DC"]
+categories: ["SKU-A12", "SKU-B07", "SKU-C33", "SKU-D18", "SKU-E41", "SKU-F02", "SKU-G56"]
+metrics:
+  - {name: "Units in stock", unit: "units", lo: 80, hi: 1400, band: null, target: true, decimals: 0}
+  - {name: "On-time delivery", unit: "%", lo: 72, hi: 99.5, band: null, target: true, decimals: 1}
+  - {name: "Avg. dispatch time", unit: "hours", lo: 2, hi: 30, band: null, target: true, decimals: 1}
+  - {name: "Open tickets", unit: "tickets", lo: 15, hi: 420, band: null, target: true, decimals: 0}
+additive:
+  - {name: "Shipments", unit: "orders", parts: ["Express", "Standard", "Bulk", "Returns"], lo: 20, hi: 480, decimals: 0}
+  - {name: "Warehouse hours", unit: "hours", parts: ["Picking", "Packing", "Loading", "Cycle count"], lo: 10, hi: 180, decimals: 0}
+log_metrics:
+  - {name: "Parcels scanned", unit: "parcels", lo: 200, hi: 3000000}
+  - {name: "Backorder value", unit: "₹", lo: 900, hi: 50000000}
+title_templates:
+  - "{metric} — {context}"
+  - "{context}: {metric} ({unit})"
+contexts: ["network view", "Q3 ops review", "control tower", "weekly S&OP", "peak season"]
+category_noun: SKU
+entity_noun: distribution centre
+category_metrics:
+  - {name: "Units in stock", unit: "units", lo: 80, hi: 1400, decimals: 0}
+  - {name: "Fill rate", unit: "%", lo: 70, hi: 99.5, decimals: 1}
+  - {name: "Damaged units", unit: "units", lo: 3, hi: 90, decimals: 0}

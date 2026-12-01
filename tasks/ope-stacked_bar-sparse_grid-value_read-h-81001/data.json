@@ -1,0 +1,82 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "stacked_bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 81001
+  },
+  "task_id": "ope-stacked_bar-sparse_grid-value_read-h-81001",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Shipments — peak season",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Shipments",
+  "unit": "orders",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": true,
+  "series": [
+    {
+      "name": "Express",
+      "values": [
+        473,
+        87,
+        403,
+        327,
+        439,
+        476,
+        469
+      ]
+    },
+    {
+      "name": "Standard",
+      "values": [
+        161,
+        123,
+        467,
+        43,
+        31,
+        328,
+        351
+      ]
+    },
+    {
+      "name": "Bulk",
+      "values": [
+        69,
+        145,
+        220,
+        132,
+        130,
+        266,
+        135
+      ]
+    },
+    {
+      "name": "Returns",
+      "values": [
+        192,
+        152,
+        294,
+        283,
+        270,
+        54,
+        289
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Shipments (orders)"
+}

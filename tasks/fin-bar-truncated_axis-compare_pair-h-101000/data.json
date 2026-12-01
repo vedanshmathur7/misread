@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "compare_pair",
+    "difficulty": "hard",
+    "seed": 101000
+  },
+  "task_id": "fin-bar-truncated_axis-compare_pair-h-101000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Pipeline value by segment, board pack",
+  "x_name": "segment",
+  "x_label": "Segment",
+  "x": [
+    "Retail",
+    "Wholesale",
+    "Enterprise",
+    "SMB",
+    "Government",
+    "Partners",
+    "Direct"
+  ],
+  "x_is_time": false,
+  "metric": "Pipeline value",
+  "unit": "₹ lakh",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Pipeline value",
+      "values": [
+        602,
+        689,
+        665,
+        637,
+        658,
+        468,
+        695
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Pipeline value (₹ lakh)"
+}

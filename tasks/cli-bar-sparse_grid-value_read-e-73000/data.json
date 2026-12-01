@@ -1,0 +1,40 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 73000
+  },
+  "task_id": "cli-bar-sparse_grid-value_read-e-73000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Avg. length of stay — Post-op review",
+  "x_name": "ward",
+  "x_label": "Ward",
+  "x": [
+    "ICU",
+    "HDU",
+    "Paeds",
+    "Maternity"
+  ],
+  "x_is_time": false,
+  "metric": "Avg. length of stay",
+  "unit": "days",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Avg. length of stay",
+      "values": [
+        5.1,
+        4.9,
+        3.8,
+        3.3
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Avg. length of stay (days)"
+}

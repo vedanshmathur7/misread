@@ -1,0 +1,9 @@
+{
+  "text": "What was the Returns portion of Shipments for SKU-E41? Give the value in orders.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 3,
+    "x": 4
+  }
+}

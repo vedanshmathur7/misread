@@ -1,0 +1,46 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 75000
+  },
+  "task_id": "ope-bar-sparse_grid-value_read-h-75000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Q3 ops review: Units in stock (units)",
+  "x_name": "SKU",
+  "x_label": "SKU",
+  "x": [
+    "SKU-A12",
+    "SKU-B07",
+    "SKU-C33",
+    "SKU-D18",
+    "SKU-E41",
+    "SKU-F02",
+    "SKU-G56"
+  ],
+  "x_is_time": false,
+  "metric": "Units in stock",
+  "unit": "units",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Units in stock",
+      "values": [
+        751,
+        341,
+        333,
+        815,
+        1204,
+        1021,
+        1229
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Units in stock (units)"
+}

@@ -1,0 +1,55 @@
+{
+  "spec": {
+    "skin": "operations",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "easy",
+    "seed": 138000
+  },
+  "task_id": "ope-line-lookalike_colors-value_read-e-138000",
+  "domain": "Operations — inventory, logistics & SLAs",
+  "title": "Weekly S&OP: On-time delivery (%)",
+  "x_name": "day",
+  "x_label": "Day",
+  "x": [
+    "Mon",
+    "Tue",
+    "Wed",
+    "Thu",
+    "Fri",
+    "Sat"
+  ],
+  "x_is_time": true,
+  "metric": "On-time delivery",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Delhi DC",
+      "values": [
+        85.8,
+        79.7,
+        78.3,
+        76.6,
+        78.9,
+        78.6
+      ]
+    },
+    {
+      "name": "Kochi DC",
+      "values": [
+        80.0,
+        84.5,
+        91.2,
+        91.7,
+        83.6,
+        84.5
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "On-time delivery (%)"
+}

@@ -1,0 +1,48 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "truncated_axis",
+    "reasoning": "delta",
+    "difficulty": "medium",
+    "seed": 11000
+  },
+  "task_id": "fin-bar-truncated_axis-delta-m-11000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Region, FY26 — Customer churn (%)",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25"
+  ],
+  "x_is_time": true,
+  "metric": "Customer churn",
+  "unit": "%",
+  "decimals": 1,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Customer churn",
+      "values": [
+        9.3,
+        5.9,
+        6.4,
+        5.7,
+        8.0,
+        7.5,
+        5.7,
+        9.4
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Customer churn (%)"
+}

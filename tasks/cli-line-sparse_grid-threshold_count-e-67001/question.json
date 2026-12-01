@@ -1,0 +1,9 @@
+{
+  "text": "On how many days was Blood glucose outside the normal range (70–180 mg/dL)?",
+  "reasoning": "threshold_count",
+  "kind": "integer",
+  "params": {
+    "series": 0,
+    "rule": "outside_band"
+  }
+}

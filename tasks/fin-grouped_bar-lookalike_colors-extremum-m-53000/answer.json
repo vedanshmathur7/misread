@@ -1,0 +1,13 @@
+{
+  "kind": "label",
+  "value": "Mar",
+  "unit": "%",
+  "signed": false,
+  "options": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May"
+  ]
+}

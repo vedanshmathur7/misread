@@ -1,0 +1,12 @@
+{
+  "text": "By how much did New accounts change from Jan to Apr? Give the signed change in accounts (negative if it decreased).",
+  "reasoning": "delta",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": [
+      0,
+      3
+    ]
+  }
+}

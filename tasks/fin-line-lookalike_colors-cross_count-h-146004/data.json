@@ -1,0 +1,70 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "cross_count",
+    "difficulty": "hard",
+    "seed": 146004
+  },
+  "task_id": "fin-line-lookalike_colors-cross_count-h-146004",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Monthly MIS — New accounts (accounts)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "East",
+      "values": [
+        415,
+        362,
+        382,
+        368,
+        332,
+        465,
+        373,
+        365,
+        477,
+        293,
+        260
+      ]
+    },
+    {
+      "name": "Exports",
+      "values": [
+        356,
+        311,
+        317,
+        430,
+        386,
+        517,
+        322,
+        310,
+        424,
+        234,
+        334
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

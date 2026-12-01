@@ -1,0 +1,54 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "bar",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "hard",
+    "seed": 191000
+  },
+  "task_id": "fin-bar-reversed_time-delta-h-191000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "Segment, board pack — New accounts (accounts)",
+  "x_name": "month",
+  "x_label": "Month",
+  "x": [
+    "Jan",
+    "Feb",
+    "Mar",
+    "Apr",
+    "May",
+    "Jun",
+    "Jul",
+    "Aug",
+    "Sep",
+    "Oct",
+    "Nov"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "New accounts",
+      "values": [
+        274,
+        90,
+        61,
+        204,
+        325,
+        216,
+        184,
+        143,
+        136,
+        204,
+        189
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

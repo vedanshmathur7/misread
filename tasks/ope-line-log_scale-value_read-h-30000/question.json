@@ -1,0 +1,9 @@
+{
+  "text": "What was Parcels scanned for Mon 2? Give the value in parcels.",
+  "reasoning": "value_read",
+  "kind": "number",
+  "params": {
+    "series": 0,
+    "x": 7
+  }
+}

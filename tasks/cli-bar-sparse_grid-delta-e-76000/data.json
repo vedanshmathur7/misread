@@ -1,0 +1,44 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "bar",
+    "trap": "sparse_grid",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 76000
+  },
+  "task_id": "cli-bar-sparse_grid-delta-e-76000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Night handover: Blood glucose (mg/dL)",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Blood glucose",
+  "unit": "mg/dL",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Blood glucose",
+      "values": [
+        206,
+        190,
+        212,
+        268,
+        268,
+        275
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "Blood glucose (mg/dL)"
+}

@@ -1,0 +1,86 @@
+{
+  "spec": {
+    "skin": "finance",
+    "chart": "line",
+    "trap": "lookalike_colors",
+    "reasoning": "value_read",
+    "difficulty": "hard",
+    "seed": 137000
+  },
+  "task_id": "fin-line-lookalike_colors-value_read-h-137000",
+  "domain": "Finance — revenue, margins & growth",
+  "title": "New accounts by segment, board pack",
+  "x_name": "quarter",
+  "x_label": "Quarter",
+  "x": [
+    "Q1 FY24",
+    "Q2 FY24",
+    "Q3 FY24",
+    "Q4 FY24",
+    "Q1 FY25",
+    "Q2 FY25",
+    "Q3 FY25",
+    "Q4 FY25",
+    "Q1 FY26",
+    "Q2 FY26",
+    "Q3 FY26"
+  ],
+  "x_is_time": true,
+  "metric": "New accounts",
+  "unit": "accounts",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "North",
+      "values": [
+        193,
+        163,
+        59,
+        117,
+        75,
+        75,
+        242,
+        344,
+        485,
+        405,
+        328
+      ]
+    },
+    {
+      "name": "South",
+      "values": [
+        289,
+        313,
+        291,
+        561,
+        515,
+        539,
+        638,
+        536,
+        631,
+        378,
+        331
+      ]
+    },
+    {
+      "name": "East",
+      "values": [
+        416,
+        451,
+        331,
+        507,
+        551,
+        600,
+        440,
+        639,
+        568,
+        630,
+        600
+      ]
+    }
+  ],
+  "reference": null,
+  "y_label": "New accounts (accounts)"
+}

@@ -1,0 +1,49 @@
+{
+  "spec": {
+    "skin": "clinical",
+    "chart": "line",
+    "trap": "reversed_time",
+    "reasoning": "delta",
+    "difficulty": "easy",
+    "seed": 88000
+  },
+  "task_id": "cli-line-reversed_time-delta-e-88000",
+  "domain": "Clinical — patient vitals & ward data",
+  "title": "Systolic BP — Step-down unit",
+  "x_name": "hour",
+  "x_label": "Time",
+  "x": [
+    "00:00",
+    "02:00",
+    "04:00",
+    "06:00",
+    "08:00",
+    "10:00"
+  ],
+  "x_is_time": true,
+  "metric": "Systolic BP",
+  "unit": "mmHg",
+  "decimals": 0,
+  "value_scale": "linear",
+  "stacked": false,
+  "series": [
+    {
+      "name": "Systolic BP",
+      "values": [
+        142,
+        147,
+        150,
+        146,
+        157,
+        182
+      ]
+    }
+  ],
+  "reference": {
+    "kind": "band",
+    "lo": 90,
+    "hi": 140,
+    "label": "Normal range (90–140 mmHg)"
+  },
+  "y_label": "Systolic BP (mmHg)"
+}

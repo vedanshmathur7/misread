@@ -12,7 +12,7 @@ frontier multimodal models misread them, and why**.
 > clean chart right and the trap chart wrong, **the trap caused the error**. We measure this as a paired effect with
 > bootstrap confidence intervals, not as an anecdote.
 
-![console](docs/console.png)
+![A real misread: the same blood-pressure data, the same question; the model flips the sign of the change when the time axis is reversed](docs/hero.png)
 
 ---
 
@@ -76,9 +76,24 @@ a truncated axis is paired with *ratio* questions, because a truncated axis exag
 
 Rejected candidates are logged per gate in `evidence/factory_report.json`, which shows the guards doing real work.
 
-## Results
+## Results so far
 
-See `results/REPORT.md` (generated) and the **Findings** tab in the console.
+**qwen2.5-vl-7b** (open weights, run on a Kaggle T4 GPU) across all 192 minimal pairs:
+**68% correct on clean charts → 46% on trap charts**
+(Δ +21 points, 95% CI 14–29). That is 50 tasks right on clean and wrong on trap, vs 9 the other way.
+
+| trap | pairs | clean | trap | Δ points (95% CI) |
+|---|---|---|---|---|
+| log scale | 30 | 77% | 40% | **+37** (+17 to +53) |
+| dual axis | 12 | 58% | 25% | **+33** (+0 to +67) |
+| lookalike colors | 48 | 56% | 25% | **+31** (+19 to +46) |
+| sparse grid | 42 | 71% | 45% | **+26** (+12 to +40) |
+| reversed time | 24 | 54% | 38% | **+17** (+0 to +38) |
+| truncated axis | 36 | 83% | 94% | **-11** (-25 to +0) |
+
+The image at the top is a real case from this run. A systolic BP **spike** (+35 mmHg) is read as a **drop** (−35) once the
+time axis runs right-to-left. The model reads "left = earlier" instead of reading the labels. Full report:
+[`results/REPORT.md`](results/REPORT.md). More models (Qwen2.5-VL-3B, LLaVA-OneVision-7B, Gemini, Claude) are being added.
 
 ## Repository map
 ```

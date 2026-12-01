@@ -11,8 +11,8 @@ import subprocess
 import sys
 import time
 
-subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "transformers>=4.49", "accelerate",
-                "qwen-vl-utils"], check=False)
+subprocess.run([sys.executable, "-m", "pip", "install", "-q", "-U", "transformers>=4.57", "accelerate",
+                "qwen-vl-utils", "num2words"], check=False)
 
 import torch  # noqa: E402
 from PIL import Image  # noqa: E402
@@ -24,8 +24,12 @@ ALL_MODELS = {
     "qwen2.5-vl-7b": "Qwen/Qwen2.5-VL-7B-Instruct",
     "qwen2.5-vl-3b": "Qwen/Qwen2.5-VL-3B-Instruct",
     "llava-ov-7b": "llava-hf/llava-onevision-qwen2-7b-ov-hf",
+    "qwen3-vl-8b": "Qwen/Qwen3-VL-8B-Instruct",
+    "internvl3-8b": "OpenGVLab/InternVL3-8B-hf",
+    "smolvlm2-2b": "HuggingFaceTB/SmolVLM2-2.2B-Instruct",
 }
-RUN = os.environ.get("MISREAD_MODELS", "qwen2.5-vl-3b,llava-ov-7b").split(",")
+DEFAULT_RUN = "qwen2.5-vl-3b,llava-ov-7b"  # overwritten per kernel by `misread kaggle-export --models`
+RUN = os.environ.get("MISREAD_MODELS", DEFAULT_RUN).split(",")
 MODELS = [(m, ALL_MODELS[m]) for m in RUN]
 SYSTEM = (
     "You are answering a question about a chart image. Read the chart carefully. "
@@ -46,6 +50,24 @@ IMG = {os.path.basename(p): p for p in glob.glob("/kaggle/input/**/*.png", recur
 print(f"indexed {len(IMG)} images", flush=True)
 print(f"{len(items)} prompts from {root}; GPUs: {torch.cuda.device_count()}", flush=True)
 
+def generate(model, processor, img, prompt):
+    """Universal chat-template path (works for Qwen2.5/3-VL, InternVL-hf, SmolVLM, LLaVA-OV, Gemma 3);
+    falls back to a user-only message for templates without a system role."""
+    def run(msgs):
+        inputs = processor.apply_chat_template(msgs, add_generation_prompt=True, tokenize=True,
+                                               return_dict=True, return_tensors="pt")
+        inputs = inputs.to(model.device, dtype=torch.float16)
+        with torch.no_grad():
+            gen = model.generate(**inputs, max_new_tokens=400, do_sample=False)
+        return processor.batch_decode(gen[:, inputs["input_ids"].shape[1]:], skip_special_tokens=True)[0]
+    try:
+        return run([{"role": "system", "content": [{"type": "text", "text": SYSTEM}]},
+                    {"role": "user", "content": [{"type": "image", "image": img}, {"type": "text", "text": prompt}]}])
+    except Exception:
+        return run([{"role": "user", "content": [{"type": "image", "image": img},
+                                                 {"type": "text", "text": SYSTEM + "\n\n" + prompt}]}])
+
+
 for model_id, hf_name in MODELS:
     out_path = f"/kaggle/working/{model_id}.jsonl"
     done = set()
@@ -62,8 +84,12 @@ for model_id, hf_name in MODELS:
     except Exception as e:  # keep going with the next model
         print(f"!! could not load {hf_name}: {e}", flush=True)
         continue
+    n_calls = n_err = 0
     with open(out_path, "a", encoding="utf-8") as fh:
         for i, it in enumerate(items):
+            if n_calls >= 6 and n_err == n_calls:  # model is broken here; don't burn GPU hours on it
+                print(f"!! {model_id}: first {n_calls} calls all failed, skipping model", flush=True)
+                break
             for variant in ("clean", "trap"):
                 for r in range(REPEATS):
                     if (it["task_id"], variant, r) in done:
@@ -75,15 +101,12 @@ for model_id, hf_name in MODELS:
                     ]
                     st = time.time()
                     try:
-                        text_in = processor.apply_chat_template(msgs, add_generation_prompt=True)
-                        inputs = processor(images=[img], text=[text_in], return_tensors="pt").to(model.device)
-                        with torch.no_grad():
-                            gen = model.generate(**inputs, max_new_tokens=400, do_sample=False)
-                        new = gen[:, inputs["input_ids"].shape[1]:]
-                        text = processor.batch_decode(new, skip_special_tokens=True)[0]
+                        text = generate(model, processor, img, it["prompt"])
                         err = None
                     except Exception as e:  # log and continue
                         text, err = "", f"{type(e).__name__}: {str(e)[:300]}"
+                    n_calls += 1
+                    n_err += err is not None
                     fh.write(json.dumps({"model": model_id, "task_id": it["task_id"], "variant": variant,
                                          "repeat": r, "text": text, "error": err,
                                          "latency_s": round(time.time() - st, 2)}) + "\n")

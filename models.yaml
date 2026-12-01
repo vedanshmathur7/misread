@@ -23,7 +23,8 @@ models:
     repeats: 3
     price: {in: 0.10, out: 0.50}
 
-  # --- Google Gemini (free tier key from aistudio.google.com). Edit `model` if Google renames it.
+  # --- Google Gemini. NOTE: the free tier allows only 20 requests/day/model, so a full run needs billing.
+  #     (A 9-response partial free-tier run is kept in results/partial/ and is excluded from analysis.)
   - id: gemini-flash
     provider: gemini
     model: gemini-flash-latest
@@ -46,4 +47,10 @@ models:
   - id: qwen2.5-vl-3b
     provider: import
   - id: llava-ov-7b
+    provider: import
+  - id: qwen3-vl-8b
+    provider: import
+  - id: internvl3-8b
+    provider: import
+  - id: smolvlm2-2b
     provider: import

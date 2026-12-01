@@ -17,6 +17,23 @@ DATASET_SLUG = "misread-tasks"
 KERNEL_SLUG = "misread-open-vlm-eval"
 
 
+def export_kernel(root: Path, username: str, models: str, slug: str) -> Path:
+    """Write a kernel folder that runs `models` (comma-separated ids) against the existing dataset."""
+    root = Path(root)
+    kn = root / "kaggle" / "_build" / slug
+    shutil.rmtree(kn, ignore_errors=True)
+    kn.mkdir(parents=True)
+    code = (root / "kaggle" / "open_vlm_eval.py").read_text(encoding="utf-8")
+    code = code.replace('DEFAULT_RUN = "qwen2.5-vl-3b,llava-ov-7b"', f'DEFAULT_RUN = "{models}"')
+    (kn / "open_vlm_eval.py").write_text(code, encoding="utf-8")
+    (kn / "kernel-metadata.json").write_text(json.dumps({
+        "id": f"{username}/{slug}", "title": slug.replace("-", " "), "code_file": "open_vlm_eval.py",
+        "language": "python", "kernel_type": "script", "is_private": True, "enable_gpu": True,
+        "enable_internet": True, "dataset_sources": [f"{username}/{DATASET_SLUG}"],
+        "machine_shape": "NvidiaTeslaT4"}, indent=2))
+    return kn
+
+
 def export(root: Path, username: str) -> Path:
     root = Path(root)
     build = root / "kaggle" / "_build"

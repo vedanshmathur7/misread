@@ -37,6 +37,8 @@ def main(argv=None):
     ke = sub.add_parser("kaggle-export", help="bundle tasks for the Kaggle GPU notebook")
     ke.add_argument("--root", type=Path, default=Path("."))
     ke.add_argument("--username", required=True)
+    ke.add_argument("--models", default=None, help="only write a new kernel folder for these model ids")
+    ke.add_argument("--slug", default="misread-open-vlm-eval-b")
     ki = sub.add_parser("kaggle-import", help="grade Kaggle notebook outputs")
     ki.add_argument("--root", type=Path, default=Path("."))
     ki.add_argument("--outputs", type=Path, required=True)
@@ -60,8 +62,11 @@ def main(argv=None):
         from .analyze import analyze
         analyze(args.root)
     elif args.cmd == "kaggle-export":
-        from .kaggle_bridge import export
-        print("bundle at", export(args.root, args.username))
+        from .kaggle_bridge import export, export_kernel
+        if args.models:
+            print("kernel at", export_kernel(args.root, args.username, args.models, args.slug))
+        else:
+            print("bundle at", export(args.root, args.username))
     elif args.cmd == "kaggle-import":
         from .kaggle_bridge import import_outputs
         print(import_outputs(args.root, args.outputs))

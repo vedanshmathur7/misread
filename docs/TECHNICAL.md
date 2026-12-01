@@ -63,7 +63,9 @@ Python SDK, Hugging Face transformers (Kaggle notebook only). No existing benchm
 * **Development tools:** Claude Code was used as a coding assistant to write and review this repository.
 * **No model is used to create ground truth.** Answers come only from data and solvers.
 
-## 8. Manual interventions
+## 8. Manual interventions & failed runs
+LLaVA-OneVision-7B was attempted twice on Kaggle T4s and ran out of GPU memory both times (its any-resolution image tiling of 900×540 charts exceeds a 15 GB T4 even with weights moved to the second GPU); it is excluded rather than run at a reduced resolution that would differ from the other models. A free-tier Gemini run was stopped after 9 responses (20 requests/day quota); it is kept in `results/partial/` and excluded from analysis.
+
 None in the generated outputs. Every task is produced by `misread generate`. Any manual change would be logged here.
 
 ## 9. Limitations & next steps

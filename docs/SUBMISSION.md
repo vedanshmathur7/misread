@@ -10,7 +10,7 @@ Python 3.12, uv; matplotlib + numpy (deterministic data-first rendering); RapidO
 https://github.com/vedanshmathur7/misread  (public)
 
 ## Demo video
-Finished 3½-minute video: docs/misread-demo.mp4 (in the repo). Upload it to YouTube as unlisted and paste the link here and in the form.
+https://youtu.be/Mtcee8EU05o (unlisted, 3:25). Same video in the repo: docs/misread-demo.mp4.
 
 ## Solution deck (PDF ≤ 5 MB)
 docs/MISREAD_solution_deck.pdf (1.3 MB, official template, 12 slides). Upload this file in the form.

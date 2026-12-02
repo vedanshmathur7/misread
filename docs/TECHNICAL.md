@@ -38,8 +38,9 @@ rotating, so coverage is balanced by design rather than by luck. Slots run in pa
 | **Effort pinned to `medium` for every Claude model** | A like-for-like comparison (defaults differ per model). |
 
 ## 4. Assumptions
-* A careful human reads a mark within ±5 px on a 900×540 chart. The human baseline collected in the console's
-  *Beat the AI* tab tests this assumption empirically.
+* A careful human reads a mark within ±5 px on a 900×540 chart. The console's *Beat the AI* tab records people's
+  answers to the same tasks (results/human.jsonl), so the assumption can be tested empirically; no human
+  baseline has been collected for this submission yet.
 * Reference bands and target lines are labelled with their numeric values in the legend, so they are treated as exact.
 * Clinical ranges are illustrative and synthetic. **This is not medical guidance.** No real patient data is used.
 

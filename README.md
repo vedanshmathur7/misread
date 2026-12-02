@@ -14,7 +14,7 @@ frontier multimodal models misread them, and why**.
 
 [![3-minute demo: a model reads a blood-pressure spike as a drop once the time axis is reversed. Click to watch the full video.](docs/teaser.gif)](docs/misread-demo.mp4)
 
-▶ **[Watch the 3½-minute demo video](docs/misread-demo.mp4)**: the problem, the factory, the 8 gates, the live console and the results.
+▶ **[Watch the 3½-minute demo video](docs/misread-demo.mp4)**: the problem, the factory, the 8 gates, the live console and the results. Solution deck: [docs/MISREAD_solution_deck.pdf](docs/MISREAD_solution_deck.pdf).
 
 ![A real misread: the same blood-pressure data, the same question; the model flips the sign of the change when the time axis is reversed](docs/hero.png)
 

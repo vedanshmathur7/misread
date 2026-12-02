@@ -58,10 +58,14 @@ matplotlib (rendering), numpy, RapidOCR (ONNX OCR for G4), FastAPI/uvicorn (cons
 Python SDK, Hugging Face transformers (Kaggle notebook only). No existing benchmark data is used.
 
 ## 7. Models and tools (declared)
-* **Evaluated models:** see `models.yaml`. Claude (Opus/Sonnet/Haiku 5.5 via the Anthropic API), Gemini via the Google
-  API, OpenAI-compatible endpoints via OpenRouter, and open-weights VLMs run on free Kaggle T4 GPUs (`kaggle/open_vlm_eval.py`): Qwen3-VL-8B, Qwen2.5-VL-7B,
-  Qwen2.5-VL-3B, InternVL3-8B and SmolVLM2-2.2B (all 192 pairs, 1,920 graded answers, greedy decoding). Only models
-  with keys or compute available at evaluation time appear in the results.
+* **Evaluated models (in the results):** open-weights VLMs run on free Kaggle T4 GPUs (`kaggle/open_vlm_eval.py`):
+  Qwen3-VL-8B, Qwen2.5-VL-7B, Qwen2.5-VL-3B, InternVL3-8B and SmolVLM2-2.2B (all 192 pairs, 1,920 graded answers,
+  greedy decoding).
+* **Supported but not yet in the results:** adapters for hosted frontier models in `models.yaml` / `evaluate.py`:
+  Claude via the Anthropic API, Gemini via the Google API, and any OpenAI-compatible endpoint via OpenRouter. No paid
+  API credits were available during the build, so no hosted frontier model has a full run yet (see §8 for the partial
+  free-tier Gemini attempt). With a key set, `uv run misread eval --only <model-id>` adds one and `misread analyze`
+  regenerates every table.
 * **Development tools:** Claude Code was used as a coding assistant to write and review this repository.
 * **No model is used to create ground truth.** Answers come only from data and solvers.
 

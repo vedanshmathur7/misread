@@ -7350,12 +7350,12 @@
     }
   ],
   "findings": [
-    "internvl3-8b: a log scale drops accuracy by 40 points (90% -> 50%, 95% CI 23\u201357, n=30 pairs).",
-    "qwen2.5-vl-7b: a log scale drops accuracy by 37 points (77% -> 40%, 95% CI 17\u201353, n=30 pairs).",
-    "qwen3-vl-8b: a log scale drops accuracy by 33 points (87% -> 53%, 95% CI 13\u201353, n=30 pairs).",
+    "internvl3-8b: a log scale drops accuracy by 40 points (90% \u2192 50%, 95% CI 23\u201357, n=30 pairs).",
+    "qwen2.5-vl-7b: a log scale drops accuracy by 37 points (77% \u2192 40%, 95% CI 17\u201353, n=30 pairs).",
+    "qwen3-vl-8b: a log scale drops accuracy by 33 points (87% \u2192 53%, 95% CI 13\u201353, n=30 pairs).",
     "smolvlm2-2b on truncated axis / delta: median error +68% on the clean chart vs +243% with the trap.",
     "qwen2.5-vl-3b on truncated axis / delta: median error +14% on the clean chart vs +71% with the trap.",
-    "Not every trap hurts: truncated axis / value read *raises* accuracy for 3 of 5 models (e.g. internvl3-8b 50% -> 83%), likely because the zoomed axis makes values easier to read.",
+    "Not every trap hurts: truncated axis / value read *raises* accuracy for 3 of 5 models (e.g. internvl3-8b 50% \u2192 83%), likely because the zoomed axis makes values easier to read.",
     "Best model on trap charts: qwen3-vl-8b (55% on trap charts vs 72% on clean)."
   ],
   "coverage": {

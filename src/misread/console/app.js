@@ -167,7 +167,7 @@ async function loadFindings() {
     ["Human baseline", s && s.human ? pct((s.human.trap?.acc ?? s.human.clean?.acc)) : "–", s && s.human ? Object.entries(s.human).map(([v, x]) => `${v}: ${pct(x.acc)} (n=${x.n})`).join(" · ") : "play Beat the AI"],
   ];
   $("#tiles").innerHTML = tiles.map(([k, v, sub]) => `<div class="tile"><div class="k">${k}</div><div class="v">${esc(v)}</div><div class="s">${esc(sub)}</div></div>`).join("");
-  $("#findings").innerHTML = s && s.findings.length ? s.findings.map((x) => `<li>${esc(x)}</li>`).join("") : `<li class="muted">No model results yet. Run <code>misread eval</code> then <code>misread analyze</code>.</li>`;
+  $("#findings").innerHTML = s && s.findings.length ? s.findings.map((x) => `<li>${esc(x).replace(/\*(.+?)\*/g, "<em>$1</em>")}</li>`).join("") : `<li class="muted">No model results yet. Run <code>misread eval</code> then <code>misread analyze</code>.</li>`;
   $("#dumbbell").innerHTML = models.length ? dumbbell(models) : `<div class="empty-state">No results yet.</div>`;
   $("#heatmap").innerHTML = s && s.by.trap ? heatmap(s.by.trap, models.map((m) => m.model)) : `<div class="empty-state">No results yet.</div>`;
   if (s) $("#coverage").innerHTML = Object.entries(s.coverage).filter(([d]) => ["trap", "reasoning", "skin", "difficulty"].includes(d)).map(([dim, c]) => {
@@ -201,9 +201,9 @@ function dumbbell(models) {
 function heatmap(rows, models) {
   const traps = [...new Set(rows.map((r) => r.group))].sort();
   const cell = {}; rows.forEach((r) => (cell[`${r.model}|${r.group}`] = r));
-  const W = 560, L = 150, T = 70, cw = (W - L - 10) / traps.length, ch = 34, H = T + models.length * ch + 8;
+  const W = 560, L = 150, T = 70, cw = (W - L - 10) / traps.length, ch = 34, H = T + models.length * ch + 8, PAD = 56;
   const step = (d) => { const v = Math.max(0, Math.min(0.6, d)) / 0.6; return `var(--seq-${Math.round(v * 7)})`; };
-  let g = `<svg viewBox="0 0 ${W} ${H}" width="100%">`;
+  let g = `<svg viewBox="0 0 ${W + PAD} ${H}" width="100%">`;
   traps.forEach((t, j) => (g += `<text x="${L + j * cw + cw / 2}" y="${T - 10}" text-anchor="start" transform="rotate(-30 ${L + j * cw + cw / 2} ${T - 10})">${esc(nice(t))}</text>`));
   models.forEach((m, i) => {
     g += `<text x="${L - 10}" y="${T + i * ch + ch / 2 + 4}" text-anchor="end">${esc(m)}</text>`;
@@ -212,9 +212,9 @@ function heatmap(rows, models) {
       if (!r) return;
       const sig = r.delta_ci[0] > 0;
       const tipTxt = `<b>${esc(m)}</b> · ${esc(nice(t))}<br>clean ${pct(r.acc_clean)} → trap ${pct(r.acc_trap)}<br>Δ ${Math.round(100 * r.delta)} pts, 95% CI ${Math.round(100 * r.delta_ci[0])}–${Math.round(100 * r.delta_ci[1])}${sig ? " (significant)" : ""}<br>n=${r.n} pairs`;
-      const dark = r.delta > 0.3;
+      const strong = r.delta > 0.3;
       g += `<rect x="${L + j * cw + 1}" y="${T + i * ch + 1}" width="${cw - 2}" height="${ch - 2}" rx="4" fill="${step(r.delta)}" data-tip="${esc(tipTxt)}"/>`;
-      g += `<text x="${L + j * cw + cw / 2}" y="${T + i * ch + ch / 2 + 4}" text-anchor="middle" style="fill:${dark ? "#fff" : "var(--text)"};pointer-events:none">${r.delta >= 0 ? "−" : "+"}${Math.abs(Math.round(100 * r.delta))}${sig ? "*" : ""}</text>`;
+      g += `<text x="${L + j * cw + cw / 2}" y="${T + i * ch + ch / 2 + 4}" text-anchor="middle" style="fill:${strong ? "var(--hm-ink-strong)" : "var(--text)"};pointer-events:none">${Math.round(100 * r.delta) === 0 ? "0" : (r.delta > 0 ? "−" : "+") + Math.abs(Math.round(100 * r.delta))}${sig ? "*" : ""}</text>`;
     });
   });
   return g + `</svg><p class="muted">Numbers are percentage points lost on the trap chart; * = 95% CI excludes zero.</p>`;

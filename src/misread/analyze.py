@@ -165,7 +165,7 @@ def _findings(out: dict) -> list[str]:
     sig.sort(key=lambda r: -r["delta"])
     for r in sig[:3]:
         f.append(f"{r['model']}: a {r['group'].replace('_', ' ')} drops accuracy by {100 * r['delta']:.0f} points "
-                 f"({100 * r['acc_clean']:.0f}% -> {100 * r['acc_trap']:.0f}%, 95% CI "
+                 f"({100 * r['acc_clean']:.0f}% → {100 * r['acc_trap']:.0f}%, 95% CI "
                  f"{100 * r['delta_ci'][0]:.0f}–{100 * r['delta_ci'][1]:.0f}, n={r['n']} pairs).")
     for b in sorted(out["bias"], key=lambda b: -abs(b["median_rel_err_trap"] - b["median_rel_err_clean"]))[:2]:
         f.append(f"{b['model']} on {b['trap'].replace('_', ' ')} / {b['reasoning'].replace('_', ' ')}: median error "
@@ -179,7 +179,7 @@ def _findings(out: dict) -> list[str]:
         cell, rows = max(by_cell.items(), key=lambda kv: len(kv[1]))
         f.append(f"Not every trap hurts: {cell.replace('_', ' ').replace('/', ' / ')} *raises* accuracy for "
                  f"{len(rows)} of {len(out['models'])} models (e.g. {rows[0]['model']} "
-                 f"{100 * rows[0]['acc_clean']:.0f}% -> {100 * rows[0]['acc_trap']:.0f}%), likely because the zoomed axis "
+                 f"{100 * rows[0]['acc_clean']:.0f}% → {100 * rows[0]['acc_trap']:.0f}%), likely because the zoomed axis "
                  f"makes values easier to read.")
     if out["models"]:
         best = max(out["models"], key=lambda m: m["acc_trap"])

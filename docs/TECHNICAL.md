@@ -58,8 +58,9 @@ Python SDK, Hugging Face transformers (Kaggle notebook only). No existing benchm
 
 ## 7. Models and tools (declared)
 * **Evaluated models:** see `models.yaml`. Claude (Opus/Sonnet/Haiku 5.5 via the Anthropic API), Gemini via the Google
-  API, OpenAI-compatible endpoints via OpenRouter, and open-weights VLMs (Qwen2.5-VL-7B, LLaVA-OneVision-7B) run on a
-  Kaggle T4 GPU (`kaggle/open_vlm_eval.py`). Only models with keys available at evaluation time appear in the results.
+  API, OpenAI-compatible endpoints via OpenRouter, and open-weights VLMs run on free Kaggle T4 GPUs (`kaggle/open_vlm_eval.py`): Qwen3-VL-8B, Qwen2.5-VL-7B,
+  Qwen2.5-VL-3B, InternVL3-8B and SmolVLM2-2.2B (all 192 pairs, 1,920 graded answers, greedy decoding). Only models
+  with keys or compute available at evaluation time appear in the results.
 * **Development tools:** Claude Code was used as a coding assistant to write and review this repository.
 * **No model is used to create ground truth.** Answers come only from data and solvers.
 
@@ -68,7 +69,15 @@ LLaVA-OneVision-7B was attempted twice on Kaggle T4s and ran out of GPU memory b
 
 None in the generated outputs. Every task is produced by `misread generate`. Any manual change would be logged here.
 
-## 9. Limitations & next steps
+## 9. A trap that did not behave as expected
+The truncated axis is the textbook "misleading chart". In our data it did **not** hurt strong models: on
+*value read* questions it raised accuracy for 3 of 5 models (e.g. InternVL3-8B 50% → 83%), and on *ratio* questions
+only Qwen2.5-VL-3B dropped (83% → 58%). The likely reason is that a zoomed axis gives finer resolution for reading a
+single value, while models compute ratios from the printed tick values rather than bar heights. We report this as is,
+because a factory that only confirms its hypotheses would not be a measurement tool. The per-cell table is in
+`results/REPORT.md` → *By cell*.
+
+## 10. Limitations & next steps
 * Charts are matplotlib-styled; adding Plotly/Excel-like and screenshot-noise renderers would widen visual diversity.
 * Six traps cover the most common chart-design pitfalls. Further candidates: 3D bars, pie charts, smoothing that hides spikes.
 * The ±5 px assumption is global. Per-chart-type values could be fitted from the human baseline.

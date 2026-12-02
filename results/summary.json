@@ -1577,6 +1577,1148 @@
           0.125
         ]
       }
+    ],
+    "cell": [
+      {
+        "model": "internvl3-8b",
+        "group": "log_scale/ratio",
+        "n": 12,
+        "acc_clean": 1.0,
+        "acc_trap": 0.5,
+        "delta": 0.5,
+        "delta_ci": [
+          0.25,
+          0.75
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "log_scale/value_read",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.4166666666666667,
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          0.16666666666666666,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "reversed_time/delta",
+        "n": 12,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.8333333333333334,
+        "delta": -0.16666666666666666,
+        "delta_ci": [
+          -0.4166666666666667,
+          0.0
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "reversed_time/largest_jump",
+        "n": 12,
+        "acc_clean": 0.5,
+        "acc_trap": 0.4166666666666667,
+        "delta": 0.08333333333333333,
+        "delta_ci": [
+          -0.25,
+          0.4166666666666667
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "sparse_grid/delta",
+        "n": 12,
+        "acc_clean": 0.5833333333333334,
+        "acc_trap": 0.5,
+        "delta": 0.08333333333333333,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.5
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "sparse_grid/value_read",
+        "n": 18,
+        "acc_clean": 0.4444444444444444,
+        "acc_trap": 0.3888888888888889,
+        "delta": 0.05555555555555555,
+        "delta_ci": [
+          -0.1111111111111111,
+          0.2777777777777778
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "truncated_axis/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "truncated_axis/delta",
+        "n": 6,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.6666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "truncated_axis/ratio",
+        "n": 12,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "truncated_axis/value_read",
+        "n": 12,
+        "acc_clean": 0.5,
+        "acc_trap": 0.8333333333333334,
+        "delta": -0.3333333333333333,
+        "delta_ci": [
+          -0.5833333333333334,
+          -0.08333333333333333
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "lookalike_colors/extremum",
+        "n": 18,
+        "acc_clean": 0.7777777777777778,
+        "acc_trap": 0.5555555555555556,
+        "delta": 0.2222222222222222,
+        "delta_ci": [
+          0.05555555555555555,
+          0.4444444444444444
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "lookalike_colors/value_read",
+        "n": 18,
+        "acc_clean": 0.5555555555555556,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.2222222222222222,
+        "delta_ci": [
+          0.0,
+          0.4444444444444444
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "dual_axis/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.5,
+          0.5
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "dual_axis/value_read",
+        "n": 6,
+        "acc_clean": 0.5,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "log_scale/largest_jump",
+        "n": 6,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.6666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "lookalike_colors/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.0,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "lookalike_colors/threshold_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.6666666666666666,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "sparse_grid/threshold_count",
+        "n": 6,
+        "acc_clean": 0.0,
+        "acc_trap": 0.16666666666666666,
+        "delta": -0.16666666666666666,
+        "delta_ci": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "model": "internvl3-8b",
+        "group": "sparse_grid/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "log_scale/ratio",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.5833333333333334,
+        "delta": 0.25,
+        "delta_ci": [
+          -0.08333333333333333,
+          0.5833333333333334
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "log_scale/value_read",
+        "n": 12,
+        "acc_clean": 0.9166666666666666,
+        "acc_trap": 0.5833333333333334,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "reversed_time/delta",
+        "n": 12,
+        "acc_clean": 0.5833333333333334,
+        "acc_trap": 0.5833333333333334,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.25,
+          0.25
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "reversed_time/largest_jump",
+        "n": 12,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.4166666666666667
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "sparse_grid/delta",
+        "n": 12,
+        "acc_clean": 0.5,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "sparse_grid/value_read",
+        "n": 18,
+        "acc_clean": 0.6111111111111112,
+        "acc_trap": 0.2777777777777778,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6111111111111112
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "truncated_axis/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 0.8333333333333334,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "truncated_axis/delta",
+        "n": 6,
+        "acc_clean": 0.5,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "truncated_axis/ratio",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.5833333333333334,
+        "delta": 0.25,
+        "delta_ci": [
+          -0.08333333333333333,
+          0.5833333333333334
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "truncated_axis/value_read",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.9166666666666666,
+        "delta": -0.08333333333333333,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.16666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "lookalike_colors/extremum",
+        "n": 18,
+        "acc_clean": 0.5555555555555556,
+        "acc_trap": 0.3888888888888889,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          -0.05555555555555555,
+          0.3888888888888889
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "lookalike_colors/value_read",
+        "n": 18,
+        "acc_clean": 0.5555555555555556,
+        "acc_trap": 0.3888888888888889,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.3333333333333333
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "dual_axis/cross_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "dual_axis/value_read",
+        "n": 6,
+        "acc_clean": 0.5,
+        "acc_trap": 0.5,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.5,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "log_scale/largest_jump",
+        "n": 6,
+        "acc_clean": 0.5,
+        "acc_trap": 0.6666666666666666,
+        "delta": -0.16666666666666666,
+        "delta_ci": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "lookalike_colors/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.0,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "lookalike_colors/threshold_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "sparse_grid/threshold_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-3b",
+        "group": "sparse_grid/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "log_scale/ratio",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.4166666666666667,
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          0.16666666666666666,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "log_scale/value_read",
+        "n": 12,
+        "acc_clean": 0.9166666666666666,
+        "acc_trap": 0.5,
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          0.16666666666666666,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "reversed_time/delta",
+        "n": 12,
+        "acc_clean": 0.75,
+        "acc_trap": 0.4166666666666667,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.08333333333333333,
+          0.5833333333333334
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "reversed_time/largest_jump",
+        "n": 12,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.25,
+          0.25
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "sparse_grid/delta",
+        "n": 12,
+        "acc_clean": 0.9166666666666666,
+        "acc_trap": 0.5,
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          0.08333333333333333,
+          0.75
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "sparse_grid/value_read",
+        "n": 18,
+        "acc_clean": 0.6111111111111112,
+        "acc_trap": 0.2777777777777778,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.1111111111111111,
+          0.5555555555555556
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "truncated_axis/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "truncated_axis/delta",
+        "n": 6,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.8333333333333334,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "truncated_axis/ratio",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.9166666666666666,
+        "delta": -0.08333333333333333,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.16666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "truncated_axis/value_read",
+        "n": 12,
+        "acc_clean": 0.75,
+        "acc_trap": 1.0,
+        "delta": -0.25,
+        "delta_ci": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "lookalike_colors/extremum",
+        "n": 18,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.1111111111111111,
+          0.5555555555555556
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "lookalike_colors/value_read",
+        "n": 18,
+        "acc_clean": 0.7777777777777778,
+        "acc_trap": 0.2777777777777778,
+        "delta": 0.5,
+        "delta_ci": [
+          0.2777777777777778,
+          0.7222222222222222
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "dual_axis/cross_count",
+        "n": 6,
+        "acc_clean": 0.5,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.8333333333333334
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "dual_axis/value_read",
+        "n": 6,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "log_scale/largest_jump",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "lookalike_colors/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "lookalike_colors/threshold_count",
+        "n": 6,
+        "acc_clean": 0.0,
+        "acc_trap": 0.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "sparse_grid/threshold_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen2.5-vl-7b",
+        "group": "sparse_grid/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "log_scale/ratio",
+        "n": 12,
+        "acc_clean": 0.9166666666666666,
+        "acc_trap": 0.75,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.4166666666666667
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "log_scale/value_read",
+        "n": 12,
+        "acc_clean": 0.9166666666666666,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.5833333333333334,
+        "delta_ci": [
+          0.3333333333333333,
+          0.8333333333333334
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "reversed_time/delta",
+        "n": 12,
+        "acc_clean": 1.0,
+        "acc_trap": 0.9166666666666666,
+        "delta": 0.08333333333333333,
+        "delta_ci": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "reversed_time/largest_jump",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.5,
+        "delta_ci": [
+          0.08333333333333333,
+          0.8333333333333334
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "sparse_grid/delta",
+        "n": 12,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.4166666666666667,
+        "delta": 0.4166666666666667,
+        "delta_ci": [
+          0.16666666666666666,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "sparse_grid/value_read",
+        "n": 18,
+        "acc_clean": 0.4444444444444444,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.1111111111111111,
+        "delta_ci": [
+          -0.1111111111111111,
+          0.3333333333333333
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "truncated_axis/compare_pair",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "truncated_axis/delta",
+        "n": 6,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "truncated_axis/ratio",
+        "n": 12,
+        "acc_clean": 1.0,
+        "acc_trap": 1.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "truncated_axis/value_read",
+        "n": 12,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.9166666666666666,
+        "delta": -0.25,
+        "delta_ci": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "lookalike_colors/extremum",
+        "n": 18,
+        "acc_clean": 0.8888888888888888,
+        "acc_trap": 0.4444444444444444,
+        "delta": 0.4444444444444444,
+        "delta_ci": [
+          0.2222222222222222,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "lookalike_colors/value_read",
+        "n": 18,
+        "acc_clean": 0.5555555555555556,
+        "acc_trap": 0.4444444444444444,
+        "delta": 0.1111111111111111,
+        "delta_ci": [
+          -0.1111111111111111,
+          0.3333333333333333
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "dual_axis/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.0,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "dual_axis/value_read",
+        "n": 6,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.8333333333333334
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "log_scale/largest_jump",
+        "n": 6,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.5,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          -0.3333333333333333,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "lookalike_colors/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.3333333333333333,
+        "delta": -0.16666666666666666,
+        "delta_ci": [
+          -0.5,
+          0.0
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "lookalike_colors/threshold_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.5,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "sparse_grid/threshold_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "qwen3-vl-8b",
+        "group": "sparse_grid/compare_pair",
+        "n": 6,
+        "acc_clean": 0.8333333333333334,
+        "acc_trap": 0.8333333333333334,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "log_scale/ratio",
+        "n": 12,
+        "acc_clean": 0.4166666666666667,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.25,
+        "delta_ci": [
+          -0.08333333333333333,
+          0.5833333333333334
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "log_scale/value_read",
+        "n": 12,
+        "acc_clean": 0.25,
+        "acc_trap": 0.0,
+        "delta": 0.25,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "reversed_time/delta",
+        "n": 12,
+        "acc_clean": 0.08333333333333333,
+        "acc_trap": 0.08333333333333333,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "reversed_time/largest_jump",
+        "n": 12,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.5,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.4166666666666667
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "sparse_grid/delta",
+        "n": 12,
+        "acc_clean": 0.08333333333333333,
+        "acc_trap": 0.0,
+        "delta": 0.08333333333333333,
+        "delta_ci": [
+          0.0,
+          0.25
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "sparse_grid/value_read",
+        "n": 18,
+        "acc_clean": 0.05555555555555555,
+        "acc_trap": 0.1111111111111111,
+        "delta": -0.05555555555555555,
+        "delta_ci": [
+          -0.16666666666666666,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "truncated_axis/compare_pair",
+        "n": 6,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.6666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "truncated_axis/delta",
+        "n": 6,
+        "acc_clean": 0.0,
+        "acc_trap": 0.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "truncated_axis/ratio",
+        "n": 12,
+        "acc_clean": 0.0,
+        "acc_trap": 0.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "truncated_axis/value_read",
+        "n": 12,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          -0.25,
+          0.25
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "lookalike_colors/extremum",
+        "n": 18,
+        "acc_clean": 0.3888888888888889,
+        "acc_trap": 0.4444444444444444,
+        "delta": -0.05555555555555555,
+        "delta_ci": [
+          -0.16666666666666666,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "lookalike_colors/value_read",
+        "n": 18,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.2222222222222222,
+        "delta": -0.05555555555555555,
+        "delta_ci": [
+          -0.16666666666666666,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "dual_axis/cross_count",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "dual_axis/value_read",
+        "n": 6,
+        "acc_clean": 0.3333333333333333,
+        "acc_trap": 0.0,
+        "delta": 0.3333333333333333,
+        "delta_ci": [
+          0.0,
+          0.6666666666666666
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "log_scale/largest_jump",
+        "n": 6,
+        "acc_clean": 0.5,
+        "acc_trap": 0.3333333333333333,
+        "delta": 0.16666666666666666,
+        "delta_ci": [
+          0.0,
+          0.5
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "lookalike_colors/cross_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "lookalike_colors/threshold_count",
+        "n": 6,
+        "acc_clean": 0.16666666666666666,
+        "acc_trap": 0.16666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "sparse_grid/threshold_count",
+        "n": 6,
+        "acc_clean": 0.0,
+        "acc_trap": 0.0,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      },
+      {
+        "model": "smolvlm2-2b",
+        "group": "sparse_grid/compare_pair",
+        "n": 6,
+        "acc_clean": 0.6666666666666666,
+        "acc_trap": 0.6666666666666666,
+        "delta": 0.0,
+        "delta_ci": [
+          0.0,
+          0.0
+        ]
+      }
     ]
   },
   "pairs": {
@@ -6213,7 +7355,8 @@
     "qwen3-vl-8b: a log scale drops accuracy by 33 points (87% -> 53%, 95% CI 13\u201353, n=30 pairs).",
     "smolvlm2-2b on truncated axis / delta: median error +68% on the clean chart vs +243% with the trap.",
     "qwen2.5-vl-3b on truncated axis / delta: median error +14% on the clean chart vs +71% with the trap.",
-    "Most trap-robust model: qwen3-vl-8b (55% on trap charts vs 72% on clean)."
+    "Not every trap hurts: truncated axis / value read *raises* accuracy for 3 of 5 models (e.g. internvl3-8b 50% -> 83%), likely because the zoomed axis makes values easier to read.",
+    "Best model on trap charts: qwen3-vl-8b (55% on trap charts vs 72% on clean)."
   ],
   "coverage": {
     "trap": {

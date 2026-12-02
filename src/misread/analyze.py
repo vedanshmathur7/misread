@@ -99,10 +99,10 @@ def analyze(root: Path) -> dict:
             "cost_per_correct_usd": round(cost / n_correct, 6) if cost and n_correct else None,
         })
         # breakdowns
-        for dim in DIMS:
+        for dim in DIMS + ("cell",):
             groups = defaultdict(list)
             for i, t in enumerate(tids):
-                groups[spec(t)[dim]].append(i)
+                groups[f"{spec(t)['trap']}/{spec(t)['reasoning']}" if dim == "cell" else spec(t)[dim]].append(i)
             for g, ix in groups.items():
                 ix = np.array(ix)
                 out["by"].setdefault(dim, []).append({
@@ -171,9 +171,19 @@ def _findings(out: dict) -> list[str]:
         f.append(f"{b['model']} on {b['trap'].replace('_', ' ')} / {b['reasoning'].replace('_', ' ')}: median error "
                  f"{100 * b['median_rel_err_clean']:+.0f}% on the clean chart vs {100 * b['median_rel_err_trap']:+.0f}% "
                  f"with the trap.")
+    helps = [r for r in out["by"].get("cell", []) if r["n"] >= 6 and r["delta"] <= -0.15]
+    if helps:
+        by_cell = defaultdict(list)
+        for r in helps:
+            by_cell[r["group"]].append(r)
+        cell, rows = max(by_cell.items(), key=lambda kv: len(kv[1]))
+        f.append(f"Not every trap hurts: {cell.replace('_', ' ').replace('/', ' / ')} *raises* accuracy for "
+                 f"{len(rows)} of {len(out['models'])} models (e.g. {rows[0]['model']} "
+                 f"{100 * rows[0]['acc_clean']:.0f}% -> {100 * rows[0]['acc_trap']:.0f}%), likely because the zoomed axis "
+                 f"makes values easier to read.")
     if out["models"]:
         best = max(out["models"], key=lambda m: m["acc_trap"])
-        f.append(f"Most trap-robust model: {best['model']} ({100 * best['acc_trap']:.0f}% on trap charts vs "
+        f.append(f"Best model on trap charts: {best['model']} ({100 * best['acc_trap']:.0f}% on trap charts vs "
                  f"{100 * best['acc_clean']:.0f}% on clean).")
     if out.get("human"):
         h = out["human"]
@@ -194,7 +204,7 @@ def _report_md(out: dict) -> str:
                  f"{m['cost_per_correct_usd'] if m['cost_per_correct_usd'] is not None else '–'} |")
     L += ["", "flips = clean correct & trap wrong / clean wrong & trap correct. Stability = share of cells whose "
                "repeated runs agree.", ""]
-    for dim in ("trap", "reasoning", "skin", "difficulty"):
+    for dim in ("trap", "cell", "reasoning", "skin", "difficulty"):
         rows = out["by"].get(dim, [])
         if not rows:
             continue

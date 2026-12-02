@@ -233,7 +233,7 @@ function renderCards() {
     (!flips || Object.values(t.results).some((r) => r.clean >= 0.5 && r.trap < 0.5)));
   $("#xCount").textContent = `${list.length} of ${TASKS.length} tasks`;
   $("#cards").innerHTML = list.slice(0, 120).map((t) => {
-    const res = Object.entries(t.results).map(([m, r]) => `<span class="pill" data-tip="${esc(m)}: clean ${pct(r.clean)}, trap ${pct(r.trap)}">${esc(m.split("-").slice(0, 2).join("-"))} <span class="${r.clean >= 0.5 ? "ok-ink" : "no-ink"}">${r.clean >= 0.5 ? "✓" : "✗"}</span>→<span class="${r.trap >= 0.5 ? "ok-ink" : "no-ink"}">${r.trap >= 0.5 ? "✓" : "✗"}</span></span>`).join("");
+    const res = Object.entries(t.results).map(([m, r]) => `<span class="pill" data-tip="${esc(m)}: clean ${pct(r.clean)}, trap ${pct(r.trap)}">${esc(m)} <span class="${r.clean >= 0.5 ? "ok-ink" : "no-ink"}">${r.clean >= 0.5 ? "✓" : "✗"}</span>→<span class="${r.trap >= 0.5 ? "ok-ink" : "no-ink"}">${r.trap >= 0.5 ? "✓" : "✗"}</span></span>`).join("");
     return `<div class="tcard" data-id="${esc(t.task_id)}"><img loading="lazy" src="/api/img/${encodeURIComponent(t.task_id)}/trap.png" alt="trap chart">
       <div class="body"><div class="meta"><span class="chip trapc">${esc(nice(t.trap))}</span><span class="chip">${esc(nice(t.reasoning))}</span><span class="chip">${esc(t.skin)}</span><span class="chip">${esc(t.difficulty)}</span></div>
       <div class="qq">${esc(t.question)}</div><div class="res">${res}</div></div></div>`;

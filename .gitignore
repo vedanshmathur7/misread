@@ -5,3 +5,4 @@ __pycache__/
 .pytest_cache/
 kaggle/_build/
 .DS_Store
+site/

@@ -12,5 +12,8 @@ https://github.com/vedanshmathur7/misread  (public)
 ## Demo video
 https://youtu.be/Mtcee8EU05o (unlisted, 3:25). Same video in the repo: docs/misread-demo.mp4.
 
+## Deploy link
+https://vedanshmathur7.github.io/misread/ (static read-only console on GitHub Pages; built by scripts/build_static.py)
+
 ## Solution deck (PDF ≤ 5 MB)
 docs/MISREAD_solution_deck.pdf (1.3 MB, official template, 12 slides). Upload this file in the form.
